@@ -11,7 +11,7 @@
     "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio",
     "db:pull": "drizzle-kit pull",
-    "lint": "next lint",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "verify": "pnpm lint && pnpm typecheck",
     "format": "prettier --write \"**/*.{ts,tsx,json,md,css,html}\"",
@@ -72,15 +72,15 @@
     "idb": "^8.0.2",
     "lucide-react": "^0.469.0",
     "mailparser": "^3.7.2",
-    "next": "15.1.2",
+    "next": "16.0.3",
     "next-themes": "^0.4.4",
     "nextjs-toploader": "^3.8.16",
     "nuqs": "^2.3.2",
-    "react": "^19.0.0",
+    "react": "19.2.0",
     "react-colorful": "^5.6.1",
     "react-confetti": "^6.4.0",
     "react-day-picker": "8.10.1",
-    "react-dom": "^19.0.0",
+    "react-dom": "19.2.0",
     "react-dropzone": "^14.3.5",
     "react-hook-form": "^7.54.2",
     "react-resizable-panels": "^2.1.7",
@@ -93,17 +93,16 @@
   "devDependencies": {
     "@commitlint/cli": "^19.8.0",
     "@commitlint/config-conventional": "^19.8.0",
-    "@eslint/eslintrc": "^3.2.0",
     "@tauri-apps/cli": "^2.2.7",
     "@types/crypto-js": "^4.2.2",
     "@types/mailparser": "^3.4.5",
     "@types/node": "^20.17.17",
     "@types/pg": "^8.11.13",
-    "@types/react": "^19.0.8",
-    "@types/react-dom": "^19.0.3",
+    "@types/react": "19.2.6",
+    "@types/react-dom": "19.2.3",
     "drizzle-kit": "^0.31.0",
     "eslint": "^9.19.0",
-    "eslint-config-next": "15.1.6",
+    "eslint-config-next": "16.0.3",
     "husky": "^9.0.11",
     "lint-staged": "^15.2.2",
     "prettier": "^3.2.5",
@@ -120,5 +119,11 @@
     "*.{json,md,css,html}": [
       "pretty-quick --staged"
     ]
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/react": "19.2.6",
+      "@types/react-dom": "19.2.3"
+    }
   }
 }

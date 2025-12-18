@@ -118,9 +118,9 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         <NavMain items={data.navMain} />
         <NavFavorites favorites={data.favorites} />
         <NavWorkspaces workspaces={data.workspaces} />
-        <NavSecondary items={data.navSecondary} className='mt-auto' />
+        <NavSecondary items={data.navSecondary} className='mt-auto opacity-30' />
       </SidebarContent>
-      <SidebarFooter>
+      <SidebarFooter >
         <NavUser />
       </SidebarFooter>
       <SidebarRail />

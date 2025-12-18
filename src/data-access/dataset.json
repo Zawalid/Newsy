@@ -1,0 +1,2750 @@
+[
+  {
+    "name": "TechCrunch Daily",
+    "address": "newsletter@techcrunch.com",
+    "description": "The biggest stories in tech, startups, and venture capital, delivered daily to your inbox.",
+    "tags": ["tech", "startups", "venture capital", "daily news", "innovation"],
+    "rss_feed": "https://techcrunch.com/feed/",
+    "website_url": "https://techcrunch.com"
+  },
+  {
+    "name": "The Verge",
+    "address": "newsletters@theverge.com",
+    "description": "Breaking tech news, product reviews, and features from The Verge.",
+    "tags": ["tech", "gadgets", "reviews", "consumer electronics", "science"],
+    "rss_feed": "https://www.theverge.com/rss/index.xml",
+    "website_url": "https://www.theverge.com"
+  },
+  {
+    "name": "Morning Brew",
+    "address": "crew@morningbrew.com",
+    "description": "The daily email newsletter covering the latest news from Wall St. to Silicon Valley. Informative and witty.",
+    "tags": ["business", "finance", "news", "daily", "summary", "tech"],
+    "rss_feed": "https://www.morningbrew.com/daily/rss",
+    "website_url": "https://www.morningbrew.com"
+  },
+  {
+    "name": "The Hustle",
+    "address": "hello@thehustle.co",
+    "description": "Business and tech news in 5 minutes or less. Often with an entrepreneurial angle.",
+    "tags": ["business", "tech", "entrepreneurship", "startups", "daily news"],
+    "rss_feed": null,
+    "website_url": "https://thehustle.co"
+  },
+  {
+    "name": "New York Times: Morning Briefing",
+    "address": "nytdirect@nytimes.com",
+    "description": "Get the news you need to start your day, from The New York Times. Covers US and world news.",
+    "tags": ["news", "world news", "us news", "politics", "daily briefing"],
+    "rss_feed": "https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/section/morning-briefing/rss.xml",
+    "website_url": "https://www.nytimes.com/series/us-morning-briefing"
+  },
+  {
+    "name": "Wired Daily Newsletter",
+    "address": "newsletter@wired.com",
+    "description": "The most important and fascinating stories from WIRED, covering technology, science, culture, and business.",
+    "tags": ["tech", "science", "culture", "business", "innovation", "future"],
+    "rss_feed": "https://www.wired.com/feed/rss",
+    "website_url": "https://www.wired.com"
+  },
+  {
+    "name": "Quartz Daily Brief",
+    "address": "noreply@qz.com",
+    "description": "A morning rundown of the most important and interesting news from around the world, with a global business perspective.",
+    "tags": ["global business", "news", "economy", "world news", "analysis"],
+    "rss_feed": "https://qz.com/feed/",
+    "website_url": "https://qz.com"
+  },
+  {
+    "name": "Stratechery by Ben Thompson",
+    "address": "ben@stratechery.com",
+    "description": "In-depth analysis of strategy and business in tech and media. Daily updates (paid) and weekly articles (free).",
+    "tags": ["tech", "business strategy", "media", "analysis", "subscription"],
+    "rss_feed": "https://stratechery.com/feed/",
+    "website_url": "https://stratechery.com"
+  },
+  {
+    "name": "Benedict's Newsletter by Benedict Evans",
+    "address": "benedictevans@substack.com",
+    "description": "Weekly newsletter on tech and media, focusing on macro and strategic trends. From Benedict Evans.",
+    "tags": ["tech", "media", "strategy", "mobile", "trends", "analysis"],
+    "rss_feed": "https://www.ben-evans.com/benedictevans?format=rss",
+    "website_url": "https://www.ben-evans.com/newsletter"
+  },
+  {
+    "name": "Exponential View by Azeem Azhar",
+    "address": "azeem.azhar@exponentialview.co",
+    "description": "A weekly newsletter on the impact of technology on society, business, and the future. AI, climate change, and more.",
+    "tags": ["technology", "society", "ai", "future", "innovation", "climate change"],
+    "rss_feed": "https://exponentialview.co/rss/",
+    "website_url": "https://www.exponentialview.co"
+  },
+  {
+    "name": "Lenny's Newsletter",
+    "address": "lenny@lennysnewsletter.com",
+    "description": "Weekly advice on building product, driving growth, and working with people. For product managers, founders, and builders.",
+    "tags": ["product management", "growth", "startups", "career advice", "tech"],
+    "rss_feed": "https://www.lennysnewsletter.com/feed",
+    "website_url": "https://www.lennysnewsletter.com"
+  },
+  {
+    "name": "TLDR Newsletter",
+    "address": "team@tldr.tech",
+    "description": "Daily, free newsletter with links and TLDRs of the most interesting stories in startups, tech, and programming.",
+    "tags": ["tech", "startups", "programming", "daily news", "summary"],
+    "rss_feed": null,
+    "website_url": "https://tldr.tech"
+  },
+  {
+    "name": "The Skimm",
+    "address": "news@theskimm.com",
+    "description": "The daily newsletter that breaks down the latest news and events in an easy-to-understand, conversational way.",
+    "tags": ["news", "current events", "politics", "lifestyle", "daily summary"],
+    "rss_feed": null,
+    "website_url": "https://www.theskimm.com"
+  },
+  {
+    "name": "Axios AM",
+    "address": "newsletters@axios.com",
+    "description": "Mike Allen's morning newsletter on what matters in Washington and beyond. Known for its 'Smart Brevity' style.",
+    "tags": ["politics", "us news", "washington dc", "policy", "daily briefing"],
+    "rss_feed": "https://api.axios.com/feed/ কর্মসূচী/am",
+    "website_url": "https://www.axios.com/newsletters/axios-am"
+  },
+  {
+    "name": "The Information",
+    "address": "hello@theinformation.com",
+    "description": "In-depth tech journalism, original reporting on the technology industry. (Subscription required for full access)",
+    "tags": ["tech", "business", "startups", "investigative journalism", "silicon valley"],
+    "rss_feed": "https://www.theinformation.com/feed",
+    "website_url": "https://www.theinformation.com"
+  },
+  {
+    "name": "NextDraft by Dave Pell",
+    "address": "dave@nextdraft.com",
+    "description": "A quick, entertaining look at the day's most fascinating news, curated by Dave Pell.",
+    "tags": ["news", "curation", "daily", "humor", "current events"],
+    "rss_feed": "https://nextdraft.com/feed/",
+    "website_url": "https://nextdraft.com"
+  },
+  {
+    "name": "Dense Discovery",
+    "address": "kai@densediscovery.com",
+    "description": "A weekly newsletter helping you be productive, thoughtful, and creative, with a focus on design, tech, and sustainability.",
+    "tags": ["design", "tech", "productivity", "creativity", "sustainability", "curation"],
+    "rss_feed": "https://densediscovery.com/feed",
+    "website_url": "https://densediscovery.com"
+  },
+  {
+    "name": "Finimize",
+    "address": "hello@finimize.com",
+    "description": "Understand today's financial news in 3 minutes. Easy to understand, jargon-free.",
+    "tags": ["finance", "investing", "stock market", "personal finance", "news"],
+    "rss_feed": null,
+    "website_url": "https://www.finimize.com"
+  },
+  {
+    "name": "The Browser",
+    "address": "editors@thebrowser.com",
+    "description": "A daily (paid) or weekly (free) selection of five outstanding articles from around the web, curated for quality and interest.",
+    "tags": ["curation", "long-form journalism", "essays", "culture", "science", "intellectual"],
+    "rss_feed": "https://thebrowser.com/feed.xml",
+    "website_url": "https://thebrowser.com"
+  },
+  {
+    "name": "Brain Pickings (now The Marginalian)",
+    "address": "hello@themarginalian.org",
+    "description": "Maria Popova's free Sunday digest of the week's most unmissable articles on creativity, psychology, art, science, design, and philosophy.",
+    "tags": ["creativity", "philosophy", "art", "science", "psychology", "literature", "culture"],
+    "rss_feed": "https://www.themarginalian.org/feed/",
+    "website_url": "https://www.themarginalian.org"
+  },
+  {
+    "name": "Software Engineering Daily Newsletter",
+    "address": "newsletter@softwareengineeringdaily.com",
+    "description": "Daily interviews about technical software topics. Aims to be the best place to learn about software.",
+    "tags": ["software engineering", "development", "programming", "tech interviews", "podcast"],
+    "rss_feed": "https://softwareengineeringdaily.com/feed/podcast/",
+    "website_url": "https://softwareengineeringdaily.com"
+  },
+  {
+    "name": "Cybersecurity Weekly",
+    "address": "updates@cybersecurityventures.com",
+    "description": "A roundup of the latest cybersecurity news, threats, breaches, and industry trends.",
+    "tags": ["cybersecurity", "infosec", "hacking", "data breach", "privacy", "weekly"],
+    "rss_feed": null,
+    "website_url": "https://cybersecurityventures.com"
+  },
+  {
+    "name": "Import AI",
+    "address": "jack@importai.net",
+    "description": "A weekly newsletter about artificial intelligence, read by researchers, engineers, and policy-makers, curated by Jack Clark.",
+    "tags": ["ai", "artificial intelligence", "machine learning", "deep learning", "research", "ethics"],
+    "rss_feed": "https://jack-clark.net/feed/",
+    "website_url": "https://jack-clark.net/import-ai/"
+  },
+  {
+    "name": "SaaS Weekly",
+    "address": "team@saasweekly.com",
+    "description": "A weekly newsletter for SaaS founders, executives, and investors featuring the best content on SaaS.",
+    "tags": ["saas", "software as a service", "startups", "business", "growth", "metrics"],
+    "rss_feed": null,
+    "website_url": "https://www.saasweekly.com"
+  },
+  {
+    "name": "Frontend Focus",
+    "address": "hello@frontendfoc.us",
+    "description": "A once–weekly roundup of the best front-end news, articles and tutorials. HTML, CSS, WebGL, Canvas, browser tech, and more.",
+    "tags": ["frontend", "web development", "html", "css", "javascript", "ui", "ux"],
+    "rss_feed": "https://frontendfoc.us/rss",
+    "website_url": "https://frontendfoc.us"
+  },
+  {
+    "name": "DevOps'ish",
+    "address": "chris@devopsish.com",
+    "description": "A weekly newsletter by Chris Short covering DevOps, Cloud Native, Hybrid Cloud, and other tech.",
+    "tags": ["devops", "cloud native", "kubernetes", "cloud computing", "sre", "automation"],
+    "rss_feed": "https://devopsish.com/rss/",
+    "website_url": "https://devopsish.com"
+  },
+  {
+    "name": "Marketing Brew",
+    "address": "crew@marketingbrew.com",
+    "description": "Delivers the latest news and insights in the marketing world, from social media trends to ad tech.",
+    "tags": ["marketing", "advertising", "social media", "branding", "digital marketing"],
+    "rss_feed": "https://www.marketingbrew.com/rss",
+    "website_url": "https://www.marketingbrew.com"
+  },
+  {
+    "name": "Stacked Marketer",
+    "address": "hello@stackedmarketer.com",
+    "description": "Curated digital marketing news, tech, and actionable advice, delivered daily.",
+    "tags": ["digital marketing", "seo", "ppc", "social media marketing", "affiliate marketing"],
+    "rss_feed": null,
+    "website_url": "https://stackedmarketer.com"
+  },
+  {
+    "name": "The Diff",
+    "address": "byrne@thediff.co",
+    "description": "Byrne Hobart's newsletter on inflections in finance and technology. Deep analysis and unique perspectives.",
+    "tags": ["finance", "technology", "investing", "analysis", "startups", "economics"],
+    "rss_feed": "https://www.thediff.co/feed",
+    "website_url": "https://www.thediff.co"
+  },
+  {
+    "name": "Not Boring by Packy McCormick",
+    "address": "packy@notboring.email",
+    "description": "Covers strategy, startups, and the internet with a mix of optimism and analysis. Often explores Web3 and new tech frontiers.",
+    "tags": ["startups", "strategy", "tech", "web3", "crypto", "future", "business"],
+    "rss_feed": "https://www.notboring.co/feed",
+    "website_url": "https://www.notboring.co"
+  },
+  {
+    "name": "Garry Tan's Newsletter",
+    "address": "garry@garrytan.com",
+    "description": "Insights on startups, investing, engineering, and product from Garry Tan, President & CEO of Y Combinator.",
+    "tags": ["startups", "venture capital", "y combinator", "investing", "founder advice"],
+    "rss_feed": "https://blog.garrytan.com/feed",
+    "website_url": "https://blog.garrytan.com/"
+  },
+  {
+    "name": "Wait But Why",
+    "address": "newsletter@waitbutwhy.com",
+    "description": "Long-form posts that are a unique blend of depth, humor, and illustration on a wide range of topics.",
+    "tags": ["long-form", "explainers", "science", "philosophy", "humor", "technology"],
+    "rss_feed": "https://waitbutwhy.com/feed",
+    "website_url": "https://waitbutwhy.com"
+  },
+  {
+    "name": "James Clear 3-2-1 Thursday",
+    "address": "james@jamesclear.com",
+    "description": "3 short ideas from James, 2 quotes from others, and 1 question to ponder. Focused on habits, productivity, and self-improvement.",
+    "tags": ["productivity", "habits", "self-improvement", "decision making", "quotes"],
+    "rss_feed": "https://jamesclear.com/feed",
+    "website_url": "https://jamesclear.com/3-2-1"
+  },
+  {
+    "name": "Tim Ferriss - 5-Bullet Friday",
+    "address": "tim@tim.blog",
+    "description": "Tim Ferriss shares 5 things he's been loving, using, or pondering — from books and gadgets to quotes and lifehacks.",
+    "tags": ["productivity", "lifehacks", "books", "tools", "self-experimentation", "podcasts"],
+    "rss_feed": "https://tim.blog/feed/",
+    "website_url": "https://tim.blog/friday"
+  },
+  {
+    "name": "Atlas Obscura Daily Newsletter",
+    "address": "newsletter@atlasobscura.com",
+    "description": "Daily dose of wonder & discovery. Uncover curious places, amazing stories, and unique foods from around the world.",
+    "tags": ["travel", "curiosity", "history", "hidden gems", "adventure", "exploration"],
+    "rss_feed": "https://www.atlasobscura.com/feeds/daily",
+    "website_url": "https://www.atlasobscura.com/newsletters"
+  },
+  {
+    "name": "Bon Appétit - Basically",
+    "address": "newsletter@bonappetit.com",
+    "description": "Recipes, cooking tips, and food culture from Bon Appétit, focusing on approachable cooking for everyone.",
+    "tags": ["cooking", "food", "recipes", "kitchen tips", "beginner cooking"],
+    "rss_feed": "https://www.bonappetit.com/feed/basically/rss",
+    "website_url": "https://www.bonappetit.com/basically"
+  },
+  {
+    "name": "The Athletic Newsletter",
+    "address": "newsletters@theathletic.com",
+    "description": "In-depth sports coverage, analysis, and storytelling from The Athletic. (Often tailored to specific sports/teams).",
+    "tags": ["sports", "nfl", "nba", "mlb", "nhl", "soccer", "analysis"],
+    "rss_feed": null,
+    "website_url": "https://theathletic.com/newsletters/"
+  },
+  {
+    "name": "Flow State",
+    "address": "hello@flowstate.fm",
+    "description": "A daily newsletter that delivers two hours of music perfect for working and creative focus.",
+    "tags": ["music", "focus", "productivity", "work", "ambient", "electronic"],
+    "rss_feed": null,
+    "website_url": "https://flowstate.fm"
+  },
+  {
+    "name": "The Ann Friedman Weekly",
+    "address": "ann@annfriedman.com",
+    "description": "A smart, thoughtful weekly newsletter with links to read, a GIF, and an essay by Ann Friedman.",
+    "tags": ["culture", "feminism", "politics", "essays", "reading list", "media"],
+    "rss_feed": "https://www.annfriedman.com/feed",
+    "website_url": "https://www.annfriedman.com/weekly"
+  },
+  {
+    "name": "The Prepared",
+    "address": "news@theprepared.com",
+    "description": "Practical, rational, and research-backed advice for emergency preparedness and survival.",
+    "tags": ["preparedness", "survival", "emergency", "self-reliance", "gear", "skills"],
+    "rss_feed": "https://theprepared.com/feed/",
+    "website_url": "https://theprepared.com"
+  },
+  {
+    "name": "Investopedia Newsletter",
+    "address": "newsletter@investopedia.com",
+    "description": "Daily market insights, investing education, and personal finance tips from Investopedia.",
+    "tags": ["investing", "personal finance", "stock market", "education", "financial literacy"],
+    "rss_feed": "https://www.investopedia.com/feedbuilder/feed/getfeed/?feedName=rss_flat",
+    "website_url": "https://www.investopedia.com/newsletter-sign-up-4770027"
+  },
+  {
+    "name": "CoinDesk Weekly Roundup",
+    "address": "newsletters@coindesk.com",
+    "description": "A weekly recap of the most important news and analysis in the world of cryptocurrency and blockchain.",
+    "tags": ["cryptocurrency", "bitcoin", "ethereum", "blockchain", "digital assets", "web3"],
+    "rss_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "website_url": "https://www.coindesk.com/newsletters"
+  },
+  {
+    "name": "Seth Godin's Blog (via email)",
+    "address": "seth@sethgodin.com",
+    "description": "Short, insightful daily posts on marketing, leadership, change, and the way ideas spread.",
+    "tags": ["marketing", "leadership", "ideas", "inspiration", "entrepreneurship", "daily"],
+    "rss_feed": "http://feeds.feedblitz.com/sethsblog",
+    "website_url": "https://seths.blog"
+  },
+  {
+    "name": "NPR Daily News",
+    "address": "nprnews@npr.org",
+    "description": "A daily roundup of top news stories from NPR, covering national and international events.",
+    "tags": ["news", "us news", "world news", "politics", "npr", "daily"],
+    "rss_feed": "https://feeds.npr.org/1001/rss.xml",
+    "website_url": "https://www.npr.org/sections/news/"
+  },
+  {
+    "name": "The Guardian Today US",
+    "address": "us.today@theguardian.com",
+    "description": "The Guardian's flagship daily newsletter, bringing you the world's most important news, selected for a US audience.",
+    "tags": ["news", "world news", "us news", "politics", "investigative journalism", "daily"],
+    "rss_feed": "https://www.theguardian.com/us-news/rss",
+    "website_url": "https://www.theguardian.com/info/2022/feb/08/sign-up-for-the-guardian-today-us-newsletter"
+  },
+  {
+    "name": "Harvard Business Review - Management Tip of the Day",
+    "address": "newsletter@hbr.org",
+    "description": "A daily email with a quick, practical management tip from Harvard Business Review.",
+    "tags": ["management", "leadership", "business", "productivity", "career advice", "hbr"],
+    "rss_feed": "https://hbr.org/resources/rss/managementtip.xml",
+    "website_url": "https://hbr.org/email-newsletters"
+  },
+  {
+    "name": "Smashing Magazine Newsletter",
+    "address": "newsletter@smashingmagazine.com",
+    "description": "Useful tips, tricks, and resources for web designers and developers. Delivered bi-weekly.",
+    "tags": ["web design", "web development", "ux", "ui", "frontend", "coding"],
+    "rss_feed": "https://www.smashingmagazine.com/feed/",
+    "website_url": "https://www.smashingmagazine.com/newsletter/"
+  },
+  {
+    "name": "Designmodo Newsletter",
+    "address": "info@designmodo.com",
+    "description": "Articles, tutorials and inspiration for web designers and developers. Focus on UI/UX and web design trends.",
+    "tags": ["web design", "ui", "ux", "web development", "design tools", "inspiration"],
+    "rss_feed": "https://designmodo.com/feed/",
+    "website_url": "https://designmodo.com/newsletter/"
+  },
+  {
+    "name": "Indie Hackers",
+    "address": "team@indiehackers.com",
+    "description": "Learn from the founders behind profitable online businesses. Interviews, case studies, and community insights.",
+    "tags": ["startups", "bootstrapping", "entrepreneurship", "saas", "online business", "maker"],
+    "rss_feed": "https://www.indiehackers.com/feed.xml",
+    "website_url": "https://www.indiehackers.com/newsletter"
+  },
+  {
+    "name": "The Profile by Polina Pompliano",
+    "address": "polina@theprofile.com",
+    "description": "A weekly newsletter that studies the most successful and interesting people and companies. Features long-form profiles.",
+    "tags": ["biography", "success", "leadership", "business", "psychology", "profiles"],
+    "rss_feed": "https://theprofile.substack.com/feed",
+    "website_url": "https://theprofile.substack.com"
+  },
+  {
+    "name": "No Mercy / No Malice",
+    "address": "scott@profgalloway.com",
+    "description": "Professor Scott Galloway's weekly takes on tech, business, and life. Often provocative and insightful.",
+    "tags": ["business", "tech", "strategy", "opinion", "marketing", "finance"],
+    "rss_feed": "https://www.profgalloway.com/feed/",
+    "website_url": "https://www.profgalloway.com/"
+  },
+  {
+    "name": "JavaScript Weekly",
+    "address": "hello@javascriptweekly.com",
+    "description": "A free, once–weekly e-mail round-up of JavaScript news and articles.",
+    "tags": ["javascript", "web development", "frontend", "nodejs", "programming"],
+    "rss_feed": "https://javascriptweekly.com/rss/1g199e4k",
+    "website_url": "https://javascriptweekly.com/"
+  },
+  {
+    "name": "Node Weekly",
+    "address": "hello@nodeweekly.com",
+    "description": "A free, once–weekly e-mail round-up of Node.js news and articles.",
+    "tags": ["nodejs", "javascript", "backend", "web development", "programming"],
+    "rss_feed": "https://nodeweekly.com/rss/28d11chg",
+    "website_url": "https://nodeweekly.com/"
+  },
+  {
+    "name": "Python Weekly",
+    "address": "contact@pythonweekly.com",
+    "description": "A free weekly newsletter featuring the best curated news, articles, new releases, jobs etc related to Python.",
+    "tags": ["python", "programming", "data science", "machine learning", "backend"],
+    "rss_feed": null,
+    "website_url": "https://www.pythonweekly.com/"
+  },
+  {
+    "name": "Ruby Weekly",
+    "address": "hello@rubyweekly.com",
+    "description": "A free, once–weekly e-mail round-up of Ruby news and articles.",
+    "tags": ["ruby", "ruby on rails", "web development", "backend", "programming"],
+    "rss_feed": "https://rubyweekly.com/rss/17lm3k9b",
+    "website_url": "https://rubyweekly.com/"
+  },
+  {
+    "name": "Go Weekly",
+    "address": "news@golangweekly.com",
+    "description": "A weekly newsletter about the Go programming language.",
+    "tags": ["golang", "go", "programming", "backend", "systems programming"],
+    "rss_feed": "https://golangweekly.com/rss/",
+    "website_url": "https://golangweekly.com/"
+  },
+  {
+    "name": "Rust Weekly",
+    "address": "contact@rustweekly.org",
+    "description": "A weekly roundup of news and articles about Rust programming language.",
+    "tags": ["rust", "programming", "systems programming", "performance", "safety"],
+    "rss_feed": null,
+    "website_url": "https://rustweekly.org/"
+  },
+  {
+    "name": "Data Science Weekly",
+    "address": "editor@datascienceweekly.org",
+    "description": "A weekly newsletter featuring curated news, articles, and jobs related to data science.",
+    "tags": ["data science", "machine learning", "ai", "big data", "analytics"],
+    "rss_feed": null,
+    "website_url": "https://www.datascienceweekly.org/"
+  },
+  {
+    "name": "Artificial Intelligence Weekly",
+    "address": "newsletter@aiweekly.co",
+    "description": "The week's top AI news, tools, and events. Curated by industry professionals.",
+    "tags": ["ai", "artificial intelligence", "machine learning", "deep learning", "nlp"],
+    "rss_feed": null,
+    "website_url": "https://aiweekly.co/"
+  },
+  {
+    "name": "UX Design Weekly",
+    "address": "hello@uxdesignweekly.com",
+    "description": "A hand-picked list of the best user experience design links every week. Curated by Kenny Chen.",
+    "tags": ["ux design", "ui design", "user experience", "design", "product design"],
+    "rss_feed": "http://uxdesignweekly.com/feed/",
+    "website_url": "https://uxdesignweekly.com/"
+  },
+  {
+    "name": "Sidebar",
+    "address": "hello@sidebar.io",
+    "description": "The five best design links, every day. Curated by a team of designers.",
+    "tags": ["design", "ui design", "ux design", "web design", "graphic design", "daily"],
+    "rss_feed": "https://sidebar.io/feed.xml",
+    "website_url": "https://sidebar.io/"
+  },
+  {
+    "name": "Web Designer News",
+    "address": "noreply@webdesignernews.com",
+    "description": "A curated collection of the best news for web designers. Updated daily.",
+    "tags": ["web design", "ui design", "ux design", "frontend", "tools", "inspiration"],
+    "rss_feed": "https://www.webdesignernews.com/feed",
+    "website_url": "https://www.webdesignernews.com/"
+  },
+  {
+    "name": "CSS-Tricks Newsletter",
+    "address": "team@css-tricks.com",
+    "description": "The official newsletter of CSS-Tricks, delivering tips, tricks, and tutorials for web designers and developers.",
+    "tags": ["css", "frontend", "web design", "web development", "html", "javascript"],
+    "rss_feed": "https://css-tricks.com/feed/",
+    "website_url": "https://css-tricks.com/newsletter/"
+  },
+  {
+    "name": "Hacker News Digest",
+    "address": "digest@hndigest.com",
+    "description": "A curated digest of the top stories from Hacker News, delivered daily or weekly.",
+    "tags": ["tech", "startups", "programming", "hacker news", "curation"],
+    "rss_feed": null,
+    "website_url": "https://hndigest.com/"
+  },
+  {
+    "name": "Product Hunt Daily",
+    "address": "hello@producthunt.com",
+    "description": "The best new products, every day. Discover the latest mobile apps, websites, and technology products.",
+    "tags": ["product", "tech", "startups", "new products", "innovation", "apps"],
+    "rss_feed": "https://www.producthunt.com/feed",
+    "website_url": "https://www.producthunt.com/"
+  },
+  {
+    "name": "The Daily Stoic",
+    "address": "dailystoic@ryanholiday.net",
+    "description": "Daily email delivering a short passage of Stoic wisdom from Marcus Aurelius, Seneca, or Epictetus.",
+    "tags": ["stoicism", "philosophy", "wisdom", "self-improvement", "mindfulness", "daily"],
+    "rss_feed": null,
+    "website_url": "https://dailystoic.com/email"
+  },
+  {
+    "name": "Brain Food by Farnam Street (FS)",
+    "address": "farnamstreet@farnamstreetblog.com",
+    "description": "Weekly newsletter from Farnam Street helping you master the best of what other people have already figured out. Focus on mental models and better decision making.",
+    "tags": ["mental models", "decision making", "learning", "wisdom", "psychology", "business"],
+    "rss_feed": "https://fs.blog/feed/",
+    "website_url": "https://fs.blog/newsletter/"
+  },
+  {
+    "name": "Cal Newport's Study Hacks Blog (via email)",
+    "address": "cal@calnewport.com",
+    "description": "Essays on focused work, digital minimalism, and building a meaningful career in an increasingly distracted world.",
+    "tags": ["productivity", "focus", "deep work", "digital minimalism", "career", "study habits"],
+    "rss_feed": "https://www.calnewport.com/blog/feed/",
+    "website_url": "https://www.calnewport.com/blog/"
+  },
+  {
+    "name": "Gretchen Rubin's Updates",
+    "address": "gretchen@gretchenrubin.com",
+    "description": "Insights and tips on happiness, habits, and human nature from the author of 'The Happiness Project'.",
+    "tags": ["happiness", "habits", "self-improvement", "psychology", "well-being"],
+    "rss_feed": "https://gretchenrubin.com/feed",
+    "website_url": "https://gretchenrubin.com/resources/newsletter"
+  },
+  {
+    "name": "Zen Habits by Leo Babauta",
+    "address": "leo@zenhabits.net",
+    "description": "Finding simplicity and mindfulness in the daily chaos of our lives. It’s about clearing the clutter so we can focus on what’s important.",
+    "tags": ["minimalism", "mindfulness", "simplicity", "habits", "productivity", "zen"],
+    "rss_feed": "https://zenhabits.net/feed/",
+    "website_url": "https://zenhabits.net/"
+  },
+  {
+    "name": "Scott H. Young's Newsletter",
+    "address": "scott@scotthyoung.com",
+    "description": "Articles on learning, productivity, and living a better life. Known for ultralearning projects.",
+    "tags": ["learning", "ultralearning", "productivity", "self-improvement", "habits"],
+    "rss_feed": "https://www.scotthyoung.com/blog/feed/",
+    "website_url": "https://www.scotthyoung.com/blog/newsletter/"
+  },
+  {
+    "name": "Vox Sentences",
+    "address": "newsletters@vox.com",
+    "description": "The day's top news stories, explained. Get caught up quickly with context and analysis from Vox.",
+    "tags": ["news", "explainers", "us news", "world news", "politics", "policy"],
+    "rss_feed": "https://www.vox.com/rss/index.xml",
+    "website_url": "https://www.vox.com/newsletters"
+  },
+  {
+    "name": "The Intercept",
+    "address": "newsletters@theintercept.com",
+    "description": "Fearless, adversarial journalism that holds power accountable. In-depth investigations and analysis.",
+    "tags": ["investigative journalism", "politics", "national security", "civil liberties", "news"],
+    "rss_feed": "https://theintercept.com/feed/?rss",
+    "website_url": "https://theintercept.com/newsletters/"
+  },
+  {
+    "name": "ProPublica - The Big Story",
+    "address": "newsletters@propublica.org",
+    "description": "Receive ProPublica's biggest stories, featuring in-depth investigative journalism in the public interest.",
+    "tags": ["investigative journalism", "accountability", "public interest", "us news", "policy"],
+    "rss_feed": "http://feeds.propublica.org/propublica/main",
+    "website_url": "https://www.propublica.org/newsletters"
+  },
+  {
+    "name": "The Marshall Project - Opening Statement",
+    "address": "info@themarshallproject.org",
+    "description": "A daily roundup of criminal justice news from The Marshall Project and other top sources.",
+    "tags": ["criminal justice", "law", "prison reform", "policing", "news", "social justice"],
+    "rss_feed": "https://www.themarshallproject.org/rss.xml",
+    "website_url": "https://www.themarshallproject.org/subscribe"
+  },
+  {
+    "name": "Heated by Emily Atkin",
+    "address": "emily@heated.world",
+    "description": "A newsletter for people who are pissed off about the climate crisis. Original reporting and analysis.",
+    "tags": ["climate change", "environment", "activism", "politics", "journalism"],
+    "rss_feed": "https://heated.world/feed",
+    "website_url": "https://heated.world/"
+  },
+  {
+    "name": "Popular Information by Judd Legum",
+    "address": "judd@popular.info",
+    "description": "Independent accountability journalism. Focuses on politics and corporate accountability.",
+    "tags": ["politics", "accountability", "journalism", "us news", "corporations"],
+    "rss_feed": "https://popular.info/feed",
+    "website_url": "https://popular.info/"
+  },
+  {
+    "name": "Culture Study by Anne Helen Petersen",
+    "address": "annehelenpetersen@substack.com",
+    "description": "Essays and interviews about work, burnout, and how we live now. Often focusing on millennial and Gen Z experiences.",
+    "tags": ["culture", "work", "burnout", "millennials", "society", "essays"],
+    "rss_feed": "https://annehelen.substack.com/feed",
+    "website_url": "https://annehelen.substack.com/"
+  },
+  {
+    "name": "Letters from an American by Heather Cox Richardson",
+    "address": "heathercoxrichardson@substack.com",
+    "description": "A historian's perspective on current American political events, framed by historical context.",
+    "tags": ["history", "politics", "us politics", "current events", "analysis"],
+    "rss_feed": "https://heathercoxrichardson.substack.com/feed",
+    "website_url": "https://heathercoxrichardson.substack.com/"
+  },
+  {
+    "name": "The Bitcoin Optech Newsletter",
+    "address": "newsletter@bitcoinops.org",
+    "description": "Weekly summary of notable developments in Bitcoin Core and other Bitcoin infrastructure projects.",
+    "tags": ["bitcoin", "cryptocurrency", "blockchain", "tech", "development", "open source"],
+    "rss_feed": "https://bitcoinops.org/feed.xml",
+    "website_url": "https://bitcoinops.org/en/newsletters/"
+  },
+  {
+    "name": "Week in Ethereum News by Evan Van Ness",
+    "address": "evan@weekinethereumnews.com",
+    "description": "A weekly summary of news and developments in the Ethereum ecosystem.",
+    "tags": ["ethereum", "cryptocurrency", "blockchain", "web3", "defi", "smart contracts"],
+    "rss_feed": "https://weekinethereumnews.com/feed/",
+    "website_url": "https://weekinethereumnews.com/"
+  },
+  {
+    "name": "Bankless",
+    "address": "newsletter@banklesshq.com",
+    "description": "The ultimate guide to DeFi, crypto finance, NFTs, and Ethereum. For those on the journey to a bankless future.",
+    "tags": ["defi", "cryptocurrency", "ethereum", "web3", "finance", "nfts"],
+    "rss_feed": "https://newsletter.banklesshq.com/feed",
+    "website_url": "https://newsletter.banklesshq.com/"
+  },
+  {
+    "name": "The Generalist",
+    "address": "mario@readthegeneralist.com",
+    "description": "In-depth analysis of tech companies and trends, often with a focus on a single company per week.",
+    "tags": ["tech", "business", "startups", "finance", "analysis", "venture capital"],
+    "rss_feed": "https://www.readthegeneralist.com/feed",
+    "website_url": "https://www.readthegeneralist.com/"
+  },
+  {
+    "name": "Platformer by Casey Newton",
+    "address": "casey@platformer.news",
+    "description": "News and analysis at the intersection of Silicon Valley and democracy. Covers social media, big tech, and content moderation.",
+    "tags": ["tech", "social media", "big tech", "policy", "democracy", "journalism"],
+    "rss_feed": "https://www.platformer.news/feed",
+    "website_url": "https://www.platformer.news/"
+  },
+  {
+    "name": "The Pragmatic Engineer by Gergely Orosz",
+    "address": "gergely@pragmaticengineer.com",
+    "description": "Insights for software engineers and engineering managers, covering tech careers, software architecture, and the tech industry.",
+    "tags": ["software engineering", "tech careers", "engineering management", "big tech", "startups"],
+    "rss_feed": "https://blog.pragmaticengineer.com/rss/",
+    "website_url": "https://blog.pragmaticengineer.com/"
+  },
+  {
+    "name": "Serious Eats Newsletter",
+    "address": "newsletter@seriouseats.com",
+    "description": "Recipes, techniques, and food science from the team at Serious Eats. For passionate home cooks.",
+    "tags": ["cooking", "food", "recipes", "food science", "culinary", "techniques"],
+    "rss_feed": "https://www.seriouseats.com/feeds/latest",
+    "website_url": "https://www.seriouseats.com/newsletter-sign-up-5183886"
+  },
+  {
+    "name": "Epicurious - The Latest",
+    "address": "newsletter@epicurious.com",
+    "description": "Daily recipes, cooking tips, and food news from Epicurious.",
+    "tags": ["cooking", "food", "recipes", "kitchen tips", "dinner ideas"],
+    "rss_feed": "https://www.epicurious.com/feed/rss",
+    "website_url": "https://www.epicurious.com/newsletter"
+  },
+  {
+    "name": "NYT Cooking",
+    "address": "cookingcare@nytimes.com",
+    "description": "Daily inspiration, new recipes, and tips from the experts at New York Times Cooking.",
+    "tags": ["cooking", "recipes", "food", "nyt", "baking", "dinner"],
+    "rss_feed": "https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/section/cooking/rss.xml",
+    "website_url": "https://cooking.nytimes.com/"
+  },
+  {
+    "name": "Well+Good",
+    "address": "news@wellandgood.com",
+    "description": "Your healthiest relationship. Expert-backed wellness advice, fitness tips, nutrition guidance, and beauty news.",
+    "tags": ["wellness", "health", "fitness", "nutrition", "beauty", "self-care"],
+    "rss_feed": "https://www.wellandgood.com/feed/",
+    "website_url": "https://www.wellandgood.com/good-advice-newsletter/"
+  },
+  {
+    "name": "MindBodyGreen",
+    "address": "newsletter@mindbodygreen.com",
+    "description": "Daily inspiration for a healthier, happier life. Covers wellness, spirituality, fitness, food, and beauty.",
+    "tags": ["wellness", "health", "spirituality", "mindfulness", "nutrition", "fitness"],
+    "rss_feed": "https://www.mindbodygreen.com/rss/feed.xml",
+    "website_url": "https://www.mindbodygreen.com/register"
+  },
+  {
+    "name": "Goop",
+    "address": "editorial@goop.com",
+    "description": "A modern lifestyle brand, offering content and products across beauty, wellness, fashion, food, and home.",
+    "tags": ["lifestyle", "wellness", "beauty", "fashion", "food", "travel"],
+    "rss_feed": "https://goop.com/feed/",
+    "website_url": "https://goop.com/subscribe/"
+  },
+  {
+    "name": "Apartment Therapy - The Daily Find",
+    "address": "editorial@apartmenttherapy.com",
+    "description": "Daily dose of design inspiration, home tours, organizing tips, and real estate advice.",
+    "tags": ["home decor", "interior design", "organizing", "diy", "lifestyle", "real estate"],
+    "rss_feed": "https://www.apartmenttherapy.com/main.rss",
+    "website_url": "https://www.apartmenttherapy.com/newsletters"
+  },
+  {
+    "name": "The Points Guy Newsletter",
+    "address": "news@thepointsguy.com",
+    "description": "Maximize your travel with points and miles. News, deals, and guides for credit card rewards and loyalty programs.",
+    "tags": ["travel", "points and miles", "credit cards", "airlines", "hotels", "deals"],
+    "rss_feed": "https://thepointsguy.com/feed/",
+    "website_url": "https://thepointsguy.com/mailing-list/"
+  },
+  {
+    "name": "Scott's Cheap Flights (now Going)",
+    "address": "hello@going.com",
+    "description": "Find incredibly cheap international and domestic flight deals. (Free and premium versions).",
+    "tags": ["travel", "flights", "deals", "cheap flights", "airfare"],
+    "rss_feed": null,
+    "website_url": "https://www.going.com/"
+  },
+  {
+    "name": "Outside Magazine Dispatch",
+    "address": "dispatch@outsideinc.com",
+    "description": "Adventure, gear, travel, fitness, and health stories from Outside Magazine.",
+    "tags": ["outdoors", "adventure", "travel", "gear", "fitness", "nature", "sports"],
+    "rss_feed": "https://www.outsideonline.com/feed",
+    "website_url": "https://www.outsideonline.com/newsletter/"
+  },
+  {
+    "name": "National Geographic Newsletter",
+    "address": "newsletters@natgeo.com",
+    "description": "Inspiring photography, science, exploration, and travel stories from National Geographic.",
+    "tags": ["science", "nature", "travel", "photography", "animals", "exploration", "history"],
+    "rss_feed": "https://www.nationalgeographic.com/content/natgeo/en_US.feed.rss",
+    "website_url": "https://www.nationalgeographic.com/newsletters/"
+  },
+  {
+    "name": "Smithsonian Magazine Newsletter",
+    "address": "email@smithsonianmag.com",
+    "description": "Explore history, science, arts, culture, and innovation with stories from Smithsonian Magazine.",
+    "tags": ["history", "science", "art", "culture", "innovation", "museums"],
+    "rss_feed": "https://www.smithsonianmag.com/rss/latest_articles/",
+    "website_url": "https://www.smithsonianmag.com/page/newsletters/"
+  },
+  {
+    "name": "Astronomy Magazine Newsletter",
+    "address": "newsletters@astronomy.com",
+    "description": "The latest astronomy news, sky events, observing tips, and product reviews.",
+    "tags": ["astronomy", "space", "science", "skywatching", "telescopes", "astrophysics"],
+    "rss_feed": "https://astronomy.com/magazine/feeds/rss",
+    "website_url": "https://astronomy.com/newsletter"
+  },
+  {
+    "name": "Poetry Foundation Newsletter",
+    "address": "newsletter@poetryfoundation.org",
+    "description": "Daily poems, news from the poetry world, articles, and features from the Poetry Foundation.",
+    "tags": ["poetry", "literature", "writing", "arts", "culture"],
+    "rss_feed": "https://www.poetryfoundation.org/feed",
+    "website_url": "https://www.poetryfoundation.org/newsletter"
+  },
+  {
+    "name": "Brain Pickings Sunday Digest (now The Marginalian)",
+    "address": "sunday@themarginalian.org",
+    "description": "Maria Popova's free Sunday digest of the week's most unmissable articles on creativity, psychology, art, science, design, and philosophy. (Slightly different address/focus for Sunday edition).",
+    "tags": ["creativity", "philosophy", "art", "science", "psychology", "literature", "culture", "spirituality"],
+    "rss_feed": "https://www.themarginalian.org/feed/",
+    "website_url": "https://www.themarginalian.org"
+  }
+,
+  {
+    "name": "The Paris Review Daily",
+    "address": "daily@theparisreview.org",
+    "description": "Daily literary highlights, interviews, essays, and archival treasures from The Paris Review.",
+    "tags": ["literature", "writing", "interviews", "essays", "poetry", "fiction", "culture"],
+    "rss_feed": "https://www.theparisreview.org/feed",
+    "website_url": "https://www.theparisreview.org/blog"
+  },
+  {
+    "name": "Literary Hub Daily",
+    "address": "editor@lithub.com",
+    "description": "A daily dose of book news, excerpts, essays, and literary culture from Literary Hub.",
+    "tags": ["literature", "books", "writing", "publishing", "essays", "culture"],
+    "rss_feed": "https://lithub.com/feed/",
+    "website_url": "https://lithub.com/newsletter/"
+  },
+  {
+    "name": "Electric Literature Recommended Reading",
+    "address": "editors@electricliterature.com",
+    "description": "Weekly fiction, poetry, and essays, often highlighting emerging writers and diverse voices.",
+    "tags": ["literature", "fiction", "poetry", "essays", "short stories", "emerging writers"],
+    "rss_feed": "https://electricliterature.com/feed/",
+    "website_url": "https://electricliterature.com/sign-up-for-our-newsletter/"
+  },
+  {
+    "name": "Book Riot The Riot Rundown",
+    "address": "newsletters@bookriot.com",
+    "description": "Daily roundup of the most interesting bookish news and links from around the web.",
+    "tags": ["books", "reading", "literature", "publishing", "book recommendations", "literary news"],
+    "rss_feed": "https://bookriot.com/feed/",
+    "website_url": "https://bookriot.com/newsletter/the-riot-rundown/"
+  },
+  {
+    "name": "The Ringer Newsletter",
+    "address": "newsletter@theringer.com",
+    "description": "Sports, pop culture, tech, and more, with original reporting, analysis, and podcasts from The Ringer.",
+    "tags": ["sports", "pop culture", "movies", "tv", "music", "tech", "podcasts"],
+    "rss_feed": "https://www.theringer.com/rss/index.xml",
+    "website_url": "https://www.theringer.com/pages/newsletters"
+  },
+  {
+    "name": "FiveThirtyEight",
+    "address": "newsletters@fivethirtyeight.com",
+    "description": "Data-driven news and analysis on politics, sports, science, and culture from FiveThirtyEight.",
+    "tags": ["data journalism", "politics", "sports", "elections", "statistics", "science"],
+    "rss_feed": "https://fivethirtyeight.com/features/feed/",
+    "website_url": "https://fivethirtyeight.com/newsletter/"
+  },
+  {
+    "name": "Real Simple - Simply Stated",
+    "address": "letters@realsimple.com",
+    "description": "Practical solutions, organizing tips, recipes, and style advice to make life easier and more beautiful.",
+    "tags": ["lifestyle", "home", "organizing", "recipes", "beauty", "wellness", "life hacks"],
+    "rss_feed": "https://www.realsimple.com/syndication/allaol/latest/feed.xml",
+    "website_url": "https://www.realsimple.com/newsletter-sign-up-6742114"
+  },
+  {
+    "name": "Better Homes & Gardens - BHG Daily",
+    "address": "newsletter@bhg.com",
+    "description": "Daily inspiration for home decor, gardening, recipes, and DIY projects from Better Homes & Gardens.",
+    "tags": ["home decor", "gardening", "recipes", "diy", "crafts", "lifestyle"],
+    "rss_feed": "https://www.bhg.com/feeds/bhg/rss.xml",
+    "website_url": "https://www.bhg.com/newsletter/"
+  },
+  {
+    "name": "Food52 Newsletter",
+    "address": "hello@food52.com",
+    "description": "Recipes, cooking tips, kitchen products, and home inspiration from the Food52 community.",
+    "tags": ["cooking", "recipes", "food", "kitchen", "home", "entertaining"],
+    "rss_feed": "https://food52.com/blog.rss",
+    "website_url": "https://food52.com/newsletter/signup"
+  },
+  {
+    "name": "The Kitchn Daily",
+    "address": "newsletter@thekitchn.com",
+    "description": "Daily recipes, kitchen tips, meal plans, and product reviews for home cooks.",
+    "tags": ["cooking", "recipes", "meal planning", "kitchen tips", "food", "home cooking"],
+    "rss_feed": "https://www.thekitchn.com/main.rss",
+    "website_url": "https://www.thekitchn.com/newsletters"
+  },
+  {
+    "name": "Wirecutter Daily Deals",
+    "address": "deals@wirecutter.com",
+    "description": "Handpicked deals on top-rated products, researched and recommended by Wirecutter.",
+    "tags": ["deals", "shopping", "consumer goods", "tech", "home", "reviews"],
+    "rss_feed": null,
+    "website_url": "https://www.nytimes.com/wirecutter/deals/"
+  },
+  {
+    "name": "CNET Deals",
+    "address": "cnet@cbsinteractive.com",
+    "description": "Daily tech deals, product reviews, and buying guides from CNET.",
+    "tags": ["tech deals", "gadgets", "electronics", "shopping", "reviews"],
+    "rss_feed": "https://www.cnet.com/rss/deals/",
+    "website_url": "https://www.cnet.com/newsletters/"
+  },
+  {
+    "name": "The Morning Context",
+    "address": "newsletter@themorningcontext.com",
+    "description": "In-depth and original reportage on technology, business, and chaos from India. (Subscription)",
+    "tags": ["india", "business", "tech", "startups", "journalism", "analysis"],
+    "rss_feed": "https://themorningcontext.com/feed",
+    "website_url": "https://themorningcontext.com/"
+  },
+  {
+    "name": "Rest of World",
+    "address": "hello@restofworld.org",
+    "description": "Reporting on technology's impact beyond the Western bubble, focusing on local stories with global relevance.",
+    "tags": ["global tech", "technology", "international", "culture", "emerging markets", "journalism"],
+    "rss_feed": "https://restofworld.org/feed/latest-stories/rss",
+    "website_url": "https://restofworld.org/series/newsletters/"
+  },
+  {
+    "name": "The Ken",
+    "address": "support@the-ken.com",
+    "description": "Subscription-based business journalism from India, focusing on startups, healthcare, fintech, and edtech.",
+    "tags": ["india", "business", "startups", "tech", "fintech", "healthcare", "edtech", "journalism"],
+    "rss_feed": null,
+    "website_url": "https://the-ken.com/"
+  },
+  {
+    "name": "Above the Law",
+    "address": "tips@abovethelaw.com",
+    "description": "News, insights, and gossip about the legal profession, law firms, and law schools.",
+    "tags": ["law", "legal news", "law firms", "law school", "legal tech"],
+    "rss_feed": "https://abovethelaw.com/feed/",
+    "website_url": "https://abovethelaw.com/subscribe/"
+  },
+  {
+    "name": "STAT Morning Rounds",
+    "address": "newsletters@statnews.com",
+    "description": "A daily dose of news and analysis on health, medicine, and the life sciences from STAT News.",
+    "tags": ["health", "medicine", "biotech", "pharma", "science", "healthcare", "life sciences"],
+    "rss_feed": "https://www.statnews.com/feed/",
+    "website_url": "https://www.statnews.com/signup/"
+  },
+  {
+    "name": "Kaiser Health News (KHN) Morning Briefing",
+    "address": "khnnews@kff.org",
+    "description": "Daily coverage of healthcare policy and politics, and developments in the healthcare industry.",
+    "tags": ["healthcare", "health policy", "us news", "politics", "public health"],
+    "rss_feed": "https://khn.org/feed/",
+    "website_url": "https://khn.org/newsletters/"
+  },
+  {
+    "name": "EdSurge Next",
+    "address": "feedback@edsurge.com",
+    "description": "A weekly newsletter on the future of learning and how technology is shaping education.",
+    "tags": ["education", "edtech", "learning", "technology", "higher education", "k-12"],
+    "rss_feed": "https://edsurge.com/feed/articles",
+    "website_url": "https://edsurge.com/newsletters"
+  },
+  {
+    "name": "The Chronicle of Higher Education - Academe Today",
+    "address": "news@chronicle.com",
+    "description": "Daily news, insights, and job listings for college and university faculty and administrators.",
+    "tags": ["higher education", "academia", "university", "college", "academic jobs", "education news"],
+    "rss_feed": "https://www.chronicle.com/councils/rss?council=news",
+    "website_url": "https://www.chronicle.com/page/newsletters"
+  },
+  {
+    "name": "Inside Higher Ed - Daily News Update",
+    "address": "news@insidehighered.com",
+    "description": "Daily news, opinion, and career advice for the higher education community.",
+    "tags": ["higher education", "academia", "university", "college", "education news", "careers"],
+    "rss_feed": "https://www.insidehighered.com/rss.xml",
+    "website_url": "https://www.insidehighered.com/content/newsletters"
+  },
+  {
+    "name": "Nieman Lab Daily Digest",
+    "address": "updates@niemanlab.org",
+    "description": "The Nieman Journalism Lab's daily roundup of news and analysis about the future of journalism.",
+    "tags": ["journalism", "media", "future of news", "digital media", "publishing"],
+    "rss_feed": "https://www.niemanlab.org/feed/",
+    "website_url": "https://www.niemanlab.org/daily-digest-signup/"
+  },
+  {
+    "name": "Poynter - The Morning Mediawire",
+    "address": "news@poynter.org",
+    "description": "A daily briefing on the media industry, journalism trends, and ethics.",
+    "tags": ["media", "journalism", "news industry", "ethics", "digital media"],
+    "rss_feed": "https://www.poynter.org/feed/",
+    "website_url": "https://www.poynter.org/newsletters/"
+  },
+  {
+    "name": "A Media Operator by Jacob Donnelly",
+    "address": "jacob@amediaoperator.com",
+    "description": "Weekly newsletter analyzing the business of media, focusing on revenue, audience, and product.",
+    "tags": ["media business", "publishing", "digital media", "subscriptions", "advertising"],
+    "rss_feed": "https://amediaoperator.com/feed/",
+    "website_url": "https://amediaoperator.com/"
+  },
+  {
+    "name": "Garbage Day by Ryan Broderick",
+    "address": "ryan@garbageday.email",
+    "description": "A newsletter about web culture, memes, and the internet. Often chaotic and fun.",
+    "tags": ["internet culture", "memes", "social media", "web trends", "digital culture"],
+    "rss_feed": "https://www.garbageday.email/feed",
+    "website_url": "https://www.garbageday.email/"
+  },
+  {
+    "name": "Money Stuff by Matt Levine (Bloomberg)",
+    "address": "money-stuff@bloomberg.net",
+    "description": "Matt Levine's incredibly witty and insightful daily column on Wall Street, finance, and corporate absurdity.",
+    "tags": ["finance", "wall street", "markets", "law", "regulation", "humor", "analysis"],
+    "rss_feed": null,
+    "website_url": "https://www.bloomberg.com/opinion/authors/ARbTQlRLRjE/matthew-s-levine"
+  },
+  {
+    "name": "Femina Furens by Sady Doyle",
+    "address": "sadydoyle@substack.com",
+    "description": "Essays on feminism, horror, pop culture, and politics.",
+    "tags": ["feminism", "pop culture", "horror", "essays", "social commentary"],
+    "rss_feed": "https://sadydoyle.substack.com/feed",
+    "website_url": "https://sadydoyle.substack.com/"
+  },
+  {
+    "name": "Astral Codex Ten by Scott Alexander",
+    "address": "scott@astralcodexten.com",
+    "description": "Long-form essays on rationality, science, psychiatry, philosophy, and Effective Altruism. (Formerly Slate Star Codex).",
+    "tags": ["rationality", "philosophy", "science", "psychiatry", "effective altruism", "long-form"],
+    "rss_feed": "https://astralcodexten.substack.com/feed",
+    "website_url": "https://astralcodexten.substack.com/"
+  },
+  {
+    "name": "Robinhood Snacks",
+    "address": "snacks@robinhood.com",
+    "description": "Digestible financial news to help you understand the markets. (Though Robinhood has faced controversies).",
+    "tags": ["finance", "investing", "stock market", "business news", "daily summary"],
+    "rss_feed": null,
+    "website_url": "https://snacks.robinhood.com/"
+  },
+  {
+    "name": "Milk Road",
+    "address": "team@milkroad.com",
+    "description": "Daily crypto news and insights delivered in a fun, easy-to-understand way.",
+    "tags": ["cryptocurrency", "bitcoin", "ethereum", "web3", "defi", "nfts", "daily"],
+    "rss_feed": null,
+    "website_url": "https://www.milkroad.com/"
+  },
+  {
+    "name": "The Milkshake",
+    "address": "hello@themilkshake.com",
+    "description": "A design-focused newsletter from Design Milk, showcasing modern design, art, architecture, and technology.",
+    "tags": ["design", "art", "architecture", "interior design", "technology", "modern design"],
+    "rss_feed": "https://design-milk.com/feed/",
+    "website_url": "https://design-milk.com/milkshake/"
+  },
+  {
+    "name": "Reasons to be Cheerful",
+    "address": "newsletter@reasonstobecheerful.world",
+    "description": "Solutions-oriented journalism, curated by David Byrne. Stories about positive change and problem-solving.",
+    "tags": ["solutions journalism", "positive news", "innovation", "social impact", "optimism"],
+    "rss_feed": "https://reasonstobecheerful.world/feed/",
+    "website_url": "https://reasonstobecheerful.world/newsletter-signup/"
+  },
+  {
+    "name": "The Daily Upside",
+    "address": "editor@thedailyupside.com",
+    "description": "A free, witty, and insightful daily business newsletter founded by a former investment banker.",
+    "tags": ["business", "finance", "markets", "investing", "daily news", "analysis"],
+    "rss_feed": null,
+    "website_url": "https://www.thedailyupside.com/"
+  },
+  {
+    "name": "Chartr",
+    "address": "hello@chartr.co",
+    "description": "Data-driven storytelling in easily digestible charts. Covers business, tech, entertainment, and society.",
+    "tags": ["data visualization", "charts", "business", "tech", "society", "data storytelling"],
+    "rss_feed": "https://www.chartr.co/rss",
+    "website_url": "https://www.chartr.co/"
+  },
+  {
+    "name": "TheFutureParty",
+    "address": "hello@thefutureparty.com",
+    "description": "A daily newsletter on business, tech, and culture for the next generation of leaders.",
+    "tags": ["business", "tech", "culture", "trends", "gen z", "millennials", "future"],
+    "rss_feed": null,
+    "website_url": "https://thefutureparty.com/"
+  },
+  {
+    "name": "Fast Company Daily",
+    "address": "newsletters@fastcompany.com",
+    "description": "Daily insights on innovation, technology, leadership, and design from Fast Company.",
+    "tags": ["innovation", "business", "technology", "design", "leadership", "creativity"],
+    "rss_feed": "https://www.fastcompany.com/latest/rss",
+    "website_url": "https://www.fastcompany.com/newsletters"
+  },
+  {
+    "name": "Inc. This Morning",
+    "address": "thismorning@inc.com",
+    "description": "Daily advice, tools, and insights for entrepreneurs and small business owners from Inc. Magazine.",
+    "tags": ["entrepreneurship", "small business", "startups", "leadership", "growth"],
+    "rss_feed": "https://www.inc.com/rss/index.xml",
+    "website_url": "https://www.inc.com/newsletters"
+  },
+  {
+    "name": "Entrepreneur Daily",
+    "address": "newsletter@entrepreneur.com",
+    "description": "Daily tips, strategies, and inspiration for entrepreneurs looking to start and grow businesses.",
+    "tags": ["entrepreneurship", "business", "startups", "advice", "inspiration"],
+    "rss_feed": "https://www.entrepreneur.com/latest.rss",
+    "website_url": "https://www.entrepreneur.com/subscribe/newsletters"
+  },
+  {
+    "name": "Harvard Health Publishing - HealthBeat",
+    "address": "harvardhealth@health.harvard.edu",
+    "description": "Receive timely, actionable health information from Harvard Medical School experts.",
+    "tags": ["health", "medicine", "wellness", "nutrition", "fitness", "medical advice"],
+    "rss_feed": null,
+    "website_url": "https://www.health.harvard.edu/staying-healthy/sign-up-for-our-free-e-newsletter-healthbeat"
+  },
+  {
+    "name": "Mayo Clinic Health Letter - Digital Edition",
+    "address": "newsletters@mayoclinic.com",
+    "description": "Reliable health information, tips, and insights from Mayo Clinic experts.",
+    "tags": ["health", "medicine", "wellness", "disease prevention", "medical advice"],
+    "rss_feed": null,
+    "website_url": "https://www.mayoclinic.org/products-services/health-letter-digital-edition/itt-20460952"
+  },
+  {
+    "name": "WebMD Daily",
+    "address": "news@webmd.com",
+    "description": "Daily health and wellness news, tips, and articles from WebMD.",
+    "tags": ["health", "wellness", "medical news", "symptoms", "conditions"],
+    "rss_feed": "https://www.webmd.com/rss/webmd_rss.xml",
+    "website_url": "https://www.webmd.com/email-subscriptions"
+  },
+  {
+    "name": "Deadline Breaking News Alerts",
+    "address": "alerts@deadline.com",
+    "description": "Breaking news from Hollywood and the entertainment industry.",
+    "tags": ["entertainment", "hollywood", "movies", "tv", "breaking news", "film industry"],
+    "rss_feed": "https://deadline.com/feed/",
+    "website_url": "https://deadline.com/newsletters/"
+  },
+  {
+    "name": "Variety - Breaking News",
+    "address": "news@variety.com",
+    "description": "Get the latest entertainment news, film reviews, and box office results from Variety.",
+    "tags": ["entertainment", "movies", "tv", "hollywood", "film industry", "music"],
+    "rss_feed": "https://variety.com/feed/",
+    "website_url": "https://variety.com/newsletters/"
+  },
+  {
+    "name": "The Hollywood Reporter - Today in Entertainment",
+    "address": "newsletters@hollywoodreporter.com",
+    "description": "Daily entertainment news, reviews, and industry analysis from The Hollywood Reporter.",
+    "tags": ["entertainment", "hollywood", "movies", "tv", "film industry", "celebrity"],
+    "rss_feed": "https://www.hollywoodreporter.com/feed",
+    "website_url": "https://www.hollywoodreporter.com/newsletters-page/"
+  },
+  {
+    "name": "Pitchfork - The Pitch",
+    "address": "news@pitchfork.com",
+    "description": "The latest music news, reviews, features, and videos from Pitchfork.",
+    "tags": ["music", "music reviews", "album reviews", "indie music", "pop music", "festivals"],
+    "rss_feed": "https://pitchfork.com/rss/news/",
+    "website_url": "https://pitchfork.com/newsletter"
+  },
+  {
+    "name": "Rolling Stone Daily",
+    "address": "newsletters@rollingstone.com",
+    "description": "Daily music news, pop culture, and political coverage from Rolling Stone.",
+    "tags": ["music", "pop culture", "politics", "entertainment", "rock music"],
+    "rss_feed": "https://www.rollingstone.com/feed/",
+    "website_url": "https://www.rollingstone.com/email-preferences/"
+  },
+  {
+    "name": "Boing Boing",
+    "address": "editors@boingboing.net",
+    "description": "A directory of wonderful things. Eclectic mix of technology, science, culture, and art.",
+    "tags": ["culture", "tech", "art", "science", "internet", "weird", "curiosity"],
+    "rss_feed": "https://boingboing.net/feed",
+    "website_url": "https://boingboing.net/subscribe"
+  },
+  {
+    "name": "Kottke.org - Homegrown",
+    "address": "jason@kottke.org",
+    "description": "Jason Kottke's curated links to the best of the web, focusing on art, design, technology, and culture.",
+    "tags": ["curation", "links", "internet culture", "design", "art", "tech", "media"],
+    "rss_feed": "https://kottke.org/feeds/main",
+    "website_url": "https://kottke.org/newsletter"
+  },
+  {
+    "name": "The Outline - Power",
+    "address": "news@theoutline.com",
+    "description": "Stories about power, culture, and the future. (Note: The Outline ceased new publications but archive exists, newsletter might be inactive).",
+    "tags": ["culture", "power", "future", "tech", "media", "politics", "design"],
+    "rss_feed": null,
+    "website_url": "https://theoutline.com/"
+  },
+  {
+    "name": "Nuzzel (defunct, concept inspiration)",
+    "address": "team@nuzzel.com",
+    "description": "Formerly curated news based on what your friends and influencers were sharing. Concept for discovery.",
+    "tags": ["news discovery", "social curation", "tech news", "influencers", "defunct"],
+    "rss_feed": null,
+    "website_url": null
+  }
+,
+  {
+    "name": "The Pudding",
+    "address": "hello@pudding.cool",
+    "description": "Digital essays that explain ideas debated in culture with visual essays and data journalism.",
+    "tags": ["data visualization", "culture", "essays", "data journalism", "internet culture", "society"],
+    "rss_feed": "https://pudding.cool/rss.xml",
+    "website_url": "https://pudding.cool/"
+  },
+  {
+    "name": "The Dispatch",
+    "address": "members@thedispatch.com",
+    "description": "Fact-based reporting and analysis on politics, policy, and culture from a conservative perspective.",
+    "tags": ["politics", "conservative", "news", "analysis", "policy", "us news"],
+    "rss_feed": "https://thedispatch.com/feed",
+    "website_url": "https://thedispatch.com/newsletters"
+  },
+  {
+    "name": "Punchbowl News AM",
+    "address": "news@punchbowl.news",
+    "description": "Daily insights into the people, power, and politics in Washington D.C. Focus on congressional leadership.",
+    "tags": ["politics", "washington dc", "congress", "us government", "political news", "policy"],
+    "rss_feed": "https://punchbowl.news/feed/",
+    "website_url": "https://punchbowl.news/"
+  },
+  {
+    "name": "The Bulwark - Morning Shots",
+    "address": "newsletters@thebulwark.com",
+    "description": "Daily newsletter from Charlie Sykes offering center-right news, analysis, and commentary on politics.",
+    "tags": ["politics", "center-right", "news", "analysis", "commentary", "us politics"],
+    "rss_feed": "https://www.thebulwark.com/feed/",
+    "website_url": "https://www.thebulwark.com/newsletters/"
+  },
+  {
+    "name": "Talking Points Memo (TPM)",
+    "address": "letters@talkingpointsmemo.com",
+    "description": "Progressive news and analysis, known for investigative work and coverage of political extremism.",
+    "tags": ["politics", "progressive", "news", "investigative journalism", "us politics"],
+    "rss_feed": "https://talkingpointsmemo.com/feed/all",
+    "website_url": "https://talkingpointsmemo.com/"
+  },
+  {
+    "name": "The American Prospect - Day One",
+    "address": "info@prospect.org",
+    "description": "Daily newsletter offering progressive perspectives on politics, policy, and power.",
+    "tags": ["politics", "progressive", "policy", "us news", "economics", "social justice"],
+    "rss_feed": "https://prospect.org/feed/",
+    "website_url": "https://prospect.org/subscribe/newsletters"
+  },
+  {
+    "name": "Heleo (formerly Next Big Idea Club Curated by Malcolm Gladwell, Susan Cain, Adam Grant, and Daniel Pink)",
+    "address": "hello@heleo.com",
+    "description": "Features insights from leading thinkers and authors on psychology, business, and self-improvement. (Brand evolved, verify current newsletter).",
+    "tags": ["ideas", "psychology", "business", "self-improvement", "books", "authors", "thinking"],
+    "rss_feed": null,
+    "website_url": "https://heleo.com/"
+  },
+  {
+    "name": "Recomendo",
+    "address": "recomendo@kk.org",
+    "description": "6 brief recommendations of cool stuff, every week. From Kevin Kelly, Mark Frauenfelder, and Claudia Dawson.",
+    "tags": ["recommendations", "tools", "gadgets", "books", "media", "life hacks", "curation"],
+    "rss_feed": null,
+    "website_url": "https://www.recomendo.com/"
+  },
+  {
+    "name": "The Daily WTF",
+    "address": "submissions@thedailywtf.com",
+    "description": "A humorous look at bad software development practices and curious tales from the world of IT.",
+    "tags": ["software development", "programming", "humor", "it", "tech horror stories", "coding"],
+    "rss_feed": "http://syndication.thedailywtf.com/TheDailyWtf",
+    "website_url": "https://thedailywtf.com/"
+  },
+  {
+    "name": "Changelog Weekly",
+    "address": "weekly@changelog.com",
+    "description": "A weekly newsletter for developers – dev news, releases, and inspiring stories. From the Changelog podcast network.",
+    "tags": ["developers", "programming", "open source", "software engineering", "tech news", "podcasts"],
+    "rss_feed": "https://changelog.com/weekly/feed",
+    "website_url": "https://changelog.com/weekly"
+  },
+  {
+    "name": "PHP Weekly",
+    "address": "contact@phpweekly.com",
+    "description": "A free once-a-week newsletter curated by the community with a passion for PHP.",
+    "tags": ["php", "web development", "backend", "programming", "laravel", "symfony"],
+    "rss_feed": "https://www.phpweekly.com/rss.xml",
+    "website_url": "https://www.phpweekly.com/"
+  },
+  {
+    "name": "Serverless Status",
+    "address": "hello@serverless.email",
+    "description": "A weekly roundup of the latest news, articles, and resources for serverless technologies and architectures.",
+    "tags": ["serverless", "cloud computing", "aws lambda", "azure functions", "google cloud functions", "faas"],
+    "rss_feed": "https://serverless.email/rss",
+    "website_url": "https://serverless.email/"
+  },
+  {
+    "name": "DB Weekly",
+    "address": "hello@dbweekly.com",
+    "description": "A weekly roundup of database technology news and articles covering SQL, NoSQL, and more.",
+    "tags": ["databases", "sql", "nosql", "data engineering", "database administration", "big data"],
+    "rss_feed": "https://dbweekly.com/rss",
+    "website_url": "https://dbweekly.com/"
+  },
+  {
+    "name": "Mobile Dev Weekly",
+    "address": "hello@mobiledevweekly.com",
+    "description": "A weekly roundup for mobile development. News, articles, and links for iOS and Android developers.",
+    "tags": ["mobile development", "ios", "android", "swift", "kotlin", "react native", "flutter"],
+    "rss_feed": "https://mobiledevweekly.com/rss",
+    "website_url": "https://mobiledevweekly.com/"
+  },
+  {
+    "name": "React Status",
+    "address": "hello@react.statuscode.com",
+    "description": "A weekly roundup of the latest React and React Native links and tutorials.",
+    "tags": ["reactjs", "javascript", "frontend", "web development", "react native"],
+    "rss_feed": "https://react.statuscode.com/rss",
+    "website_url": "https://react.statuscode.com/"
+  },
+  {
+    "name": "Vue News",
+    "address": "newsletter@vuenews.io",
+    "description": "A curated roundup of the latest Vue.js news, tutorials, plugins, and more.",
+    "tags": ["vuejs", "javascript", "frontend", "web development"],
+    "rss_feed": "https://vuenews.io/feed.xml",
+    "website_url": "https://vuenews.io/"
+  },
+  {
+    "name": "Svelte Weekly",
+    "address": "info@svelteweekly.dev",
+    "description": "A weekly newsletter bringing you the latest Svelte news, components, and resources.",
+    "tags": ["svelte", "javascript", "frontend", "web development", "compiler"],
+    "rss_feed": "https://svelteweekly.dev/rss.xml",
+    "website_url": "https://svelteweekly.dev/"
+  },
+  {
+    "name": "This Week in Rust",
+    "address": "this-week-in-rust@rust-lang.org",
+    "description": "Official weekly newsletter summarizing events, discussions, and code changes in the Rust programming language community.",
+    "tags": ["rust", "programming", "systems programming", "community", "open source"],
+    "rss_feed": "https://this-week-in-rust.org/atom.xml",
+    "website_url": "https://this-week-in-rust.org/"
+  },
+  {
+    "name": "The Batch (DeepLearning.AI)",
+    "address": "thebatch@deeplearning.ai",
+    "description": "Weekly AI newsletter from Andrew Ng's DeepLearning.AI, covering breakthroughs, applications, and societal impact.",
+    "tags": ["ai", "machine learning", "deep learning", "artificial intelligence", "research", "andrew ng"],
+    "rss_feed": null,
+    "website_url": "https://www.deeplearning.ai/the-batch/"
+  },
+  {
+    "name": "Data Elixir",
+    "address": "hello@dataelixir.com",
+    "description": "A weekly newsletter of the best data science news, resources, and inspirations. Curated by Lon Riesberg.",
+    "tags": ["data science", "machine learning", "big data", "analytics", "tools", "curation"],
+    "rss_feed": "http://dataelixir.com/feed",
+    "website_url": "https://dataelixir.com/"
+  },
+  {
+    "name": "O'Reilly Data Newsletter",
+    "address": "news@oreilly.com",
+    "description": "Latest insights, trends, and analysis in data science, AI, and big data from O'Reilly Media.",
+    "tags": ["data science", "ai", "big data", "machine learning", "oreilly", "tech books"],
+    "rss_feed": null,
+    "website_url": "https://www.oreilly.com/emails/newsletters/"
+  },
+  {
+    "name": "O'Reilly Programming Newsletter",
+    "address": "news@oreilly.com",
+    "description": "Updates on new programming languages, tools, and best practices from O'Reilly Media.",
+    "tags": ["programming", "software development", "coding", "oreilly", "tech books", "languages"],
+    "rss_feed": null,
+    "website_url": "https://www.oreilly.com/emails/newsletters/"
+  },
+  {
+    "name": "Unsubscribe by Anne-Laure Le Cunff (Ness Labs)",
+    "address": "hello@nesslabs.com",
+    "description": "A newsletter about mindful productivity, creativity, and lifelong learning.",
+    "tags": ["productivity", "creativity", "neuroscience", "learning", "mindfulness", "mental models"],
+    "rss_feed": "https://nesslabs.com/feed",
+    "website_url": "https://nesslabs.com/newsletter"
+  },
+  {
+    "name": "Ask a Manager by Alison Green",
+    "address": "alison@askamanager.org",
+    "description": "Workplace advice on hiring, firing, managing, and being managed. Practical and often humorous.",
+    "tags": ["workplace advice", "management", "career", "job search", "office politics", "hr"],
+    "rss_feed": "https://www.askamanager.org/feed",
+    "website_url": "https://www.askamanager.org/"
+  },
+  {
+    "name": "Cup of Jo by Joanna Goddard",
+    "address": "hello@cupofjo.com",
+    "description": "A popular lifestyle blog and newsletter covering style, design, food, travel, relationships, and motherhood.",
+    "tags": ["lifestyle", "motherhood", "style", "design", "food", "travel", "relationships", "women"],
+    "rss_feed": "http://feeds.feedburner.com/blogspot/rkEL",
+    "website_url": "https://cupofjo.com/"
+  },
+  {
+    "name": "Man Repeller (now Repeller, archive)",
+    "address": "info@repeller.com",
+    "description": "Formerly a fashion and lifestyle site known for its unique voice and perspective. (Site closed, archive valuable for style history).",
+    "tags": ["fashion", "style", "humor", "lifestyle", "culture", "defunct"],
+    "rss_feed": null,
+    "website_url": "https://repeller.com/"
+  },
+  {
+    "name": "The Cut (New York Magazine)",
+    "address": "newsletters@nymag.com",
+    "description": "Fashion, beauty, politics, sex, and relationships with a focus on women's lives and perspectives.",
+    "tags": ["women", "fashion", "beauty", "culture", "politics", "relationships", "lifestyle"],
+    "rss_feed": "https://www.thecut.com/rss.xml",
+    "website_url": "https://www.thecut.com/newsletter-signup.html"
+  },
+  {
+    "name": "Domino Magazine",
+    "address": "support@dominomag.com",
+    "description": "Style, decor, and DIY inspiration for a chic and creative home.",
+    "tags": ["home decor", "interior design", "diy", "style", "lifestyle", "shopping"],
+    "rss_feed": "https://www.domino.com/feed/",
+    "website_url": "https://www.domino.com/newsletters"
+  },
+  {
+    "name": "Eater National",
+    "address": "newsletters@eater.com",
+    "description": "Food news, dining guides, and restaurant reviews from across the country.",
+    "tags": ["food", "restaurants", "dining", "food news", "chefs", "culinary"],
+    "rss_feed": "https://www.eater.com/rss/index.xml",
+    "website_url": "https://www.eater.com/pages/newsletters-eater"
+  },
+  {
+    "name": "Punch Drink",
+    "address": "info@punchdrink.com",
+    "description": "Online magazine focused on wine, spirits, cocktails, and bar culture.",
+    "tags": ["drinks", "cocktails", "wine", "spirits", "bar culture", "recipes"],
+    "rss_feed": "https://punchdrink.com/feed/",
+    "website_url": "https://punchdrink.com/newsletters/"
+  },
+  {
+    "name": "Wine Folly",
+    "address": "hello@winefolly.com",
+    "description": "Learn about wine with approachable articles, infographics, and videos.",
+    "tags": ["wine", "wine education", "sommelier", "vineyards", "tasting notes"],
+    "rss_feed": "https://winefolly.com/feed/",
+    "website_url": "https://winefolly.com/update/"
+  },
+  {
+    "name": "Adventure Journal",
+    "address": "contact@adventure-journal.com",
+    "description": "Online magazine for outdoor adventure, featuring stories, photography, gear, and news.",
+    "tags": ["outdoors", "adventure", "travel", "hiking", "climbing", "surfing", "skiing", "gear"],
+    "rss_feed": "https://www.adventure-journal.com/feed/",
+    "website_url": "https://www.adventure-journal.com/subscribe/"
+  },
+  {
+    "name": "Gear Patrol Dispatch",
+    "address": "dispatch@gearpatrol.com",
+    "description": "Daily or weekly dose of product discovery, reviews, and guides for men's lifestyle, tech, outdoors, and automotive.",
+    "tags": ["gear", "products", "reviews", "mens lifestyle", "tech", "outdoors", "auto"],
+    "rss_feed": "https://gearpatrol.com/feed/",
+    "website_url": "https://gearpatrol.com/dispatch/"
+  },
+  {
+    "name": "Huckberry",
+    "address": "support@huckberry.com",
+    "description": "Curated shop and journal for adventurous guys, featuring apparel, gear, and stories.",
+    "tags": ["mens fashion", "gear", "outdoors", "adventure", "lifestyle", "e-commerce"],
+    "rss_feed": "https://huckberry.com/journal.rss",
+    "website_url": "https://huckberry.com/"
+  },
+  {
+    "name": "Uncrate",
+    "address": "email@uncrate.com",
+    "description": "The original buyer's guide for men. Curated selection of gear, apparel, cars, and tech.",
+    "tags": ["mens lifestyle", "gear", "tech", "cars", "fashion", "gadgets", "curation"],
+    "rss_feed": "https://uncrate.com/feed/",
+    "website_url": "https://uncrate.com/newsletter"
+  },
+  {
+    "name": "Monocle Minute",
+    "address": "minute@monocle.com",
+    "description": "Daily briefing on global affairs, business, culture, and design from Monocle magazine.",
+    "tags": ["global affairs", "business", "culture", "design", "news", "lifestyle", "international"],
+    "rss_feed": null,
+    "website_url": "https://monocle.com/minute/"
+  },
+  {
+    "name": "Kinfolk Newsletter",
+    "address": "info@kinfolkmag.com",
+    "description": "Updates from Kinfolk magazine, focusing on slow living, community, home, work, and style.",
+    "tags": ["slow living", "lifestyle", "community", "design", "home", "style", "minimalism"],
+    "rss_feed": "https://kinfolk.com/feed/",
+    "website_url": "https://kinfolk.com/subscribe/"
+  },
+  {
+    "name": "Cereal Magazine Newsletter",
+    "address": "info@readcereal.com",
+    "description": "Travel and style magazine with a focus on beautiful photography and thoughtful content.",
+    "tags": ["travel", "style", "design", "photography", "lifestyle", "minimalism"],
+    "rss_feed": "https://readcereal.com/feed/",
+    "website_url": "https://readcereal.com/newsletter/"
+  },
+  {
+    "name": "Travel + Leisure Newsletter",
+    "address": "newsletter@travelandleisure.com",
+    "description": "Travel inspiration, destination guides, hotel reviews, and travel tips.",
+    "tags": ["travel", "destinations", "hotels", "vacations", "luxury travel", "travel tips"],
+    "rss_feed": "https://www.travelandleisure.com/syndication/allaol/latest/feed.xml",
+    "website_url": "https://www.travelandleisure.com/newsletter-sign-up-6742262"
+  },
+  {
+    "name": "Condé Nast Traveler Newsletter",
+    "address": "newsletters@condenasttraveler.com",
+    "description": "Inspiring travel stories, destination ideas, and expert travel advice.",
+    "tags": ["travel", "luxury travel", "destinations", "hotels", "culture", "adventure"],
+    "rss_feed": "https://www.cntraveler.com/feed/rss",
+    "website_url": "https://www.cntraveler.com/newsletter"
+  },
+  {
+    "name": "Lonely Planet Newsletter",
+    "address": "community@lonelyplanet.com",
+    "description": "Travel guides, tips, and inspiration from Lonely Planet for planning your next adventure.",
+    "tags": ["travel", "budget travel", "adventure", "destinations", "travel guides", "backpacking"],
+    "rss_feed": "https://www.lonelyplanet.com/news/feed/atom/",
+    "website_url": "https://www.lonelyplanet.com/newsletter"
+  },
+  {
+    "name": "Fodor's Travel Newsletter",
+    "address": "editors@fodors.com",
+    "description": "Expert travel tips, destination guides, and inspirational travel content.",
+    "tags": ["travel", "destinations", "travel guides", "hotels", "family travel"],
+    "rss_feed": "https://www.fodors.com/feed",
+    "website_url": "https://www.fodors.com/newsletter-signup"
+  },
+  {
+    "name": "Messy Nessy Chic",
+    "address": "nessymessy@hotmail.fr",
+    "description": "Discovering off-beat Paris, forgotten histories, and quirky travel destinations. Cabinet of curiosities.",
+    "tags": ["travel", "paris", "history", "curiosity", "offbeat", "culture", "vintage"],
+    "rss_feed": "https://www.messynessychic.com/feed/",
+    "website_url": "https://www.messynessychic.com/the-newsletter/"
+  },
+  {
+    "name": "Damn Interesting",
+    "address": "newsletter@damninteresting.com",
+    "description": "Long-form articles about true stories from history and science that are, well, damn interesting.",
+    "tags": ["history", "science", "long-form", "curiosity", "storytelling", "weird facts"],
+    "rss_feed": "https://www.damninteresting.com/feed/",
+    "website_url": "https://www.damninteresting.com/join/"
+  },
+  {
+    "name": "Longform.org",
+    "address": "hello@longform.org",
+    "description": "Curated list of new and classic non-fiction articles from around the web. Great for finding in-depth reads.",
+    "tags": ["long-form journalism", "essays", "non-fiction", "curation", "reading", "storytelling"],
+    "rss_feed": "https://longform.org/feed.xml",
+    "website_url": "https://longform.org/newsletter"
+  },
+  {
+    "name": "Pocket Hits",
+    "address": "contact@getpocket.com",
+    "description": "The best articles and videos from across the web, curated by Pocket. Personalized recommendations.",
+    "tags": ["curation", "articles", "videos", "reading list", "content discovery", "productivity"],
+    "rss_feed": null,
+    "website_url": "https://getpocket.com/newsletter"
+  },
+  {
+    "name": "Refind",
+    "address": "hello@refind.com",
+    "description": "Daily selection of links tailored to your interests, powered by AI and community curation.",
+    "tags": ["content discovery", "curation", "ai", "personalized news", "tech", "productivity"],
+    "rss_feed": null,
+    "website_url": "https://refind.com/"
+  },
+  {
+    "name": "The Daily JStor",
+    "address": "daily@jstor.org",
+    "description": "Provides scholarly context to news and current events, drawing from the JSTOR digital library.",
+    "tags": ["academia", "research", "history", "current events", "scholarship", "education", "jstor"],
+    "rss_feed": "https://daily.jstor.org/feed/",
+    "website_url": "https://daily.jstor.org/newsletter/"
+  },
+  {
+    "name": "Aeon Newsletter",
+    "address": "editors@aeon.co",
+    "description": "Deeply thoughtful essays and ideas on philosophy, science, psychology, society, and culture.",
+    "tags": ["philosophy", "science", "psychology", "society", "culture", "essays", "long-form", "ideas"],
+    "rss_feed": "https://aeon.co/feed.rss",
+    "website_url": "https://aeon.co/newsletter"
+  },
+  {
+    "name": "Psyche Newsletter (from Aeon)",
+    "address": "editors@psyche.co",
+    "description": "Practical guides, ideas and inspiration for a better life, drawing on psychology, philosophy and the arts.",
+    "tags": ["psychology", "philosophy", "self-help", "well-being", "mental health", "wisdom"],
+    "rss_feed": "https://psyche.co/feed",
+    "website_url": "https://psyche.co/newsletter"
+  }
+,
+  {
+    "name": "Nautilus Magazine Newsletter",
+    "address": "info@nautil.us",
+    "description": "Science, philosophy, and culture explored through beautiful storytelling and original essays.",
+    "tags": ["science", "philosophy", "culture", "long-form", "essays", "nature", "cosmos"],
+    "rss_feed": "https://nautil.us/feed/",
+    "website_url": "https://nautil.us/newsletter"
+  },
+  {
+    "name": "Quanta Magazine Newsletter",
+    "address": "editors@quantamagazine.org",
+    "description": "In-depth coverage of research developments in mathematics, physics, computer science, and biology.",
+    "tags": ["science", "mathematics", "physics", "computer science", "biology", "research", "long-form"],
+    "rss_feed": "https://www.quantamagazine.org/feed",
+    "website_url": "https://www.quantamagazine.org/newsletter/"
+  },
+  {
+    "name": "Undark Magazine",
+    "address": "info@undark.org",
+    "description": "Explores science at the intersection of politics, culture, and ethics. Independent, non-profit journalism.",
+    "tags": ["science", "ethics", "politics", "culture", "journalism", "environment", "health"],
+    "rss_feed": "https://undark.org/feed/",
+    "website_url": "https://undark.org/about/contact-us/"
+  },
+  {
+    "name": "Grist - The Daily",
+    "address": "newsletters@grist.org",
+    "description": "Daily environmental news and commentary with a solutions-oriented approach. Climate, justice, and sustainability.",
+    "tags": ["environment", "climate change", "sustainability", "environmental justice", "news", "solutions journalism"],
+    "rss_feed": "https://grist.org/feed/",
+    "website_url": "https://grist.org/subscribe/"
+  },
+  {
+    "name": "Yale E360 Digest",
+    "address": "e360@yale.edu",
+    "description": "Daily digest of global environmental news, analysis, and opinion from Yale Environment 360.",
+    "tags": ["environment", "climate change", "conservation", "sustainability", "ecology", "global news"],
+    "rss_feed": "https://e360.yale.edu/feed",
+    "website_url": "https://e360.yale.edu/newsletter"
+  },
+  {
+    "name": "Inside Climate News - Today's Climate",
+    "address": "info@insideclimatenews.org",
+    "description": "Daily non-partisan reporting on climate change, energy, and the environment.",
+    "tags": ["climate change", "environment", "energy", "policy", "news", "investigative journalism"],
+    "rss_feed": "https://insideclimatenews.org/feed/",
+    "website_url": "https://insideclimatenews.org/newsletter/"
+  },
+  {
+    "name": "Carbon Brief - Daily Briefing",
+    "address": "info@carbonbrief.org",
+    "description": "UK-based website covering the latest developments in climate science, climate policy and energy policy.",
+    "tags": ["climate change", "climate science", "energy policy", "uk", "global policy", "data"],
+    "rss_feed": "https://www.carbonbrief.org/feed/",
+    "website_url": "https://www.carbonbrief.org/newsletter-sign-up"
+  },
+  {
+    "name": "The Climate Crisis (The New Yorker)",
+    "address": "newsletters@newyorker.com",
+    "description": "Reporting and essays on the climate crisis from The New Yorker writers.",
+    "tags": ["climate change", "environment", "new yorker", "journalism", "essays", "long-form"],
+    "rss_feed": null,
+    "website_url": "https://www.newyorker.com/newsletters"
+  },
+  {
+    "name": "Bloomberg Green Daily",
+    "address": "feedback@bloomberg.com",
+    "description": "Daily newsletter on the business, science, and technology of climate change from Bloomberg.",
+    "tags": ["climate change", "business", "sustainability", "green tech", "finance", "energy"],
+    "rss_feed": null,
+    "website_url": "https://www.bloomberg.com/green"
+  },
+  {
+    "name": "Canary Media",
+    "address": "info@canarymedia.com",
+    "description": "Independent journalism on the transition to a decarbonized economy and society.",
+    "tags": ["clean energy", "decarbonization", "climate solutions", "renewable energy", "sustainability", "journalism"],
+    "rss_feed": "https://www.canarymedia.com/articles/feed",
+    "website_url": "https://www.canarymedia.com/subscribe"
+  },
+  {
+    "name": "Visual Capitalist",
+    "address": "info@visualcapitalist.com",
+    "description": "Data-driven visuals that help explain complex topics like markets, technology, energy, and the global economy.",
+    "tags": ["data visualization", "infographics", "business", "finance", "technology", "economy", "investing"],
+    "rss_feed": "https://www.visualcapitalist.com/feed/",
+    "website_url": "https://www.visualcapitalist.com/subscribe/"
+  },
+  {
+    "name": "Morningstar Newsletter",
+    "address": "morningstar@morningstar.com",
+    "description": "Investment insights, stock analysis, and personal finance advice from Morningstar.",
+    "tags": ["investing", "stocks", "mutual funds", "etfs", "personal finance", "financial planning", "retirement"],
+    "rss_feed": null,
+    "website_url": "https://www.morningstar.com/sign-up"
+  },
+  {
+    "name": "Barron's Daily",
+    "address": "support@barrons.com",
+    "description": "Daily market analysis, investment ideas, and financial news from Barron's.",
+    "tags": ["investing", "stock market", "finance", "wealth management", "financial news", "analysis"],
+    "rss_feed": null,
+    "website_url": "https://www.barrons.com/newsletters"
+  },
+  {
+    "name": "The Wall Street Journal - What's News",
+    "address": "support@wsj.com",
+    "description": "Morning and evening editions of the top business and financial news from The Wall Street Journal.",
+    "tags": ["business news", "financial news", "markets", "economy", "politics", "wsj", "daily"],
+    "rss_feed": "https://www.wsj.com/xml/rss/3_7011.xml",
+    "website_url": "https://www.wsj.com/newsletters"
+  },
+  {
+    "name": "Financial Times - FirstFT",
+    "address": "firstft@ft.com",
+    "description": "A daily briefing of the top global business stories from the Financial Times.",
+    "tags": ["global business", "finance", "markets", "economy", "ft", "international news", "daily"],
+    "rss_feed": "https://www.ft.com/rss",
+    "website_url": "https://www.ft.com/newsletters"
+  },
+  {
+    "name": "The Economist Espresso",
+    "address": "espresso@economist.com",
+    "description": "A daily morning news briefing from the editors of The Economist. Short and sharp.",
+    "tags": ["global news", "politics", "business", "finance", "economy", "daily briefing", "economist"],
+    "rss_feed": null,
+    "website_url": "https://www.economist.com/espresso"
+  },
+  {
+    "name": "Curbed",
+    "address": "newsletters@curbed.com",
+    "description": "All things cities and design: architecture, urbanism, real estate, and interior design.",
+    "tags": ["cities", "urbanism", "architecture", "real estate", "interior design", "design", "housing"],
+    "rss_feed": "https://www.curbed.com/rss.xml",
+    "website_url": "https://www.curbed.com/newsletter-signup.html"
+  },
+  {
+    "name": "CityLab Daily",
+    "address": "citylab@bloomberg.com",
+    "description": "Bloomberg CityLab's daily newsletter on urban solutions, city life, design, and transportation.",
+    "tags": ["urbanism", "cities", "transportation", "sustainability", "housing", "design", "policy"],
+    "rss_feed": null,
+    "website_url": "https://www.bloomberg.com/citylab"
+  },
+  {
+    "name": "ArchDaily News",
+    "address": "newsletter@archdaily.com",
+    "description": "The latest architecture news, projects, and products from around the world.",
+    "tags": ["architecture", "design", "building", "construction", "urbanism", "architects"],
+    "rss_feed": "https://www.archdaily.com/feed",
+    "website_url": "https://www.archdaily.com/newsletter"
+  },
+  {
+    "name": "Dezeen Daily",
+    "address": "newsletters@dezeen.com",
+    "description": "Daily dose of architecture and design news, projects, and jobs from Dezeen.",
+    "tags": ["architecture", "design", "interior design", "technology", "art", "sustainability"],
+    "rss_feed": "http://feeds.feedburner.com/dezeen",
+    "website_url": "https://www.dezeen.com/dezeen-daily-newsletter/"
+  },
+  {
+    "name": "DesignTAXI Daily",
+    "address": "news@designtaxi.com",
+    "description": "Daily news and inspiration for creatives, covering design, art, tech, and advertising.",
+    "tags": ["design", "art", "advertising", "creativity", "tech", "inspiration", "branding"],
+    "rss_feed": "http://designtaxi.com/news.rss",
+    "website_url": "https://designtaxi.com/subscribe"
+  },
+  {
+    "name": "Creative Boom - Inspiration",
+    "address": "hello@creativeboom.com",
+    "description": "Daily or weekly dose of inspiration, tips, and resources for the creative community.",
+    "tags": ["creativity", "art", "design", "illustration", "photography", "graphic design", "inspiration"],
+    "rss_feed": "https://www.creativeboom.com/feed/",
+    "website_url": "https://www.creativeboom.com/newsletter/"
+  },
+  {
+    "name": "It's Nice That - Daily",
+    "address": "hello@itsnicethat.com",
+    "description": "Showcasing the best in creativity, including graphic design, illustration, art, and photography.",
+    "tags": ["creativity", "graphic design", "illustration", "art", "photography", "design inspiration"],
+    "rss_feed": "https://www.itsnicethat.com/feed",
+    "website_url": "https://www.itsnicethat.com/signup"
+  },
+  {
+    "name": "The Dieline",
+    "address": "info@thedieline.com",
+    "description": "The leading media brand for consumer package design and branding.",
+    "tags": ["package design", "branding", "design", "packaging", "consumer goods", "sustainability"],
+    "rss_feed": "https://thedieline.com/feed/",
+    "website_url": "https://thedieline.com/blog/subscribe-to-our-newsletter"
+  },
+  {
+    "name": "Brand New (UnderConsideration)",
+    "address": "brandnew@underconsideration.com",
+    "description": "Chronicles and provides opinions on corporate and brand identity work. (Often requires subscription for full content).",
+    "tags": ["branding", "logo design", "corporate identity", "graphic design", "design criticism"],
+    "rss_feed": "https://www.underconsideration.com/brandnew/feed/",
+    "website_url": "https://www.underconsideration.com/brandnew/"
+  },
+  {
+    "name": "The Book Cover Review",
+    "address": "hello@bookcoverreview.com",
+    "description": "A curated collection of the best book cover designs.",
+    "tags": ["book cover design", "graphic design", "publishing", "art", "illustration"],
+    "rss_feed": null,
+    "website_url": "https://bookcoverreview.com/"
+  },
+  {
+    "name": "Spine Magazine",
+    "address": "info@spinemagazine.co",
+    "description": "A magazine about book design, cover art, and the stories behind them.",
+    "tags": ["book design", "cover art", "publishing", "graphic design", "illustration", "typography"],
+    "rss_feed": "https://spinemagazine.co/articles?format=rss",
+    "website_url": "https://spinemagazine.co/"
+  },
+  {
+    "name": "Print Magazine Daily Heller",
+    "address": "info@printmag.com",
+    "description": "Steven Heller's daily column on graphic design, illustration, and visual culture.",
+    "tags": ["graphic design", "illustration", "visual culture", "design history", "typography", "art"],
+    "rss_feed": "https://www.printmag.com/feed/",
+    "website_url": "https://www.printmag.com/newsletter-sign-up/"
+  },
+  {
+    "name": "Hyperallergic Daily",
+    "address": "daily@hyperallergic.com",
+    "description": "A forum for serious, playful, and radical perspectives on art and culture in the world today.",
+    "tags": ["art", "culture", "contemporary art", "art criticism", "museums", "galleries"],
+    "rss_feed": "https://hyperallergic.com/feed/",
+    "website_url": "https://hyperallergic.com/newsletter/"
+  },
+  {
+    "name": "Colossal",
+    "address": "hello@colossal.art",
+    "description": "Art, design, and visual culture. Showcasing creativity and innovation from around the world.",
+    "tags": ["art", "design", "craft", "photography", "illustration", "street art", "visual culture"],
+    "rss_feed": "https://www.thisiscolossal.com/feed/",
+    "website_url": "https://www.thisiscolossal.com/newsletter/"
+  },
+  {
+    "name": "Artsy Editorial",
+    "address": "editorial@artsy.net",
+    "description": "The latest art world news, artist features, and market analysis from Artsy.",
+    "tags": ["art", "art market", "contemporary art", "art history", "artists", "galleries", "museums"],
+    "rss_feed": "https://www.artsy.net/rss/news",
+    "website_url": "https://www.artsy.net/"
+  },
+  {
+    "name": "The Art Newspaper - Daily Briefing",
+    "address": "subscribe@theartnewspaper.com",
+    "description": "International news, analysis, and events from the art world.",
+    "tags": ["art news", "art market", "museums", "galleries", "exhibitions", "heritage"],
+    "rss_feed": "https://www.theartnewspaper.com/rss.xml",
+    "website_url": "https://www.theartnewspaper.com/account/register-newsletter"
+  },
+  {
+    "name": "Juxtapoz Magazine",
+    "address": "info@juxtapoz.com",
+    "description": "Contemporary and underground art, including street art, illustration, and pop surrealism.",
+    "tags": ["art", "contemporary art", "street art", "illustration", "pop surrealism", "lowbrow art"],
+    "rss_feed": "https://www.juxtapoz.com/news/?format=feed&type=rss",
+    "website_url": "https://www.juxtapoz.com/newsletter/"
+  },
+  {
+    "name": "My Modern Met - The Modern Met Minute",
+    "address": "newsletter@mymodernmet.com",
+    "description": "Celebrating creativity and promoting a positive culture by spotlighting the best sides of humanity.",
+    "tags": ["art", "design", "photography", "craft", "architecture", "inspiration", "creativity"],
+    "rss_feed": "https://mymodernmet.com/feed/",
+    "website_url": "https://mymodernmet.com/newsletter-signup/"
+  },
+  {
+    "name": "Creative Review - CR Briefing",
+    "address": "editorial@creativereview.co.uk",
+    "description": "Insights and inspiration from the world of advertising, design, and visual culture.",
+    "tags": ["creativity", "advertising", "design", "graphic design", "branding", "visual culture"],
+    "rss_feed": "https://www.creativereview.co.uk/feed/",
+    "website_url": "https://www.creativereview.co.uk/register/"
+  },
+  {
+    "name": "Adweek Morning Digest",
+    "address": "newsletters@adweek.com",
+    "description": "The latest news, trends, and insights in advertising, media, and marketing.",
+    "tags": ["advertising", "marketing", "media", "branding", "digital advertising", "agencies"],
+    "rss_feed": "https://www.adweek.com/feed/",
+    "website_url": "https://www.adweek.com/newsletters/"
+  },
+  {
+    "name": "Ad Age Wake-Up Call",
+    "address": "newsletters@adage.com",
+    "description": "Daily marketing and media news, analysis, and insights from Advertising Age.",
+    "tags": ["advertising", "marketing", "media", "branding", "agencies", "trends"],
+    "rss_feed": "https://adage.com/rss-feeds",
+    "website_url": "https://adage.com/newsletters"
+  },
+  {
+    "name": "Campaign US Breakfast Briefing",
+    "address": "news.us@campaignlive.com",
+    "description": "Daily news and analysis for the advertising, marketing, and media industries in the US.",
+    "tags": ["advertising", "marketing", "media", "branding", "us market", "agencies"],
+    "rss_feed": "https://www.campaignlive.com/rss/bulletin/Campaign%20US%20Breakfast%20Briefing",
+    "website_url": "https://www.campaignlive.com/us/preferences"
+  },
+  {
+    "name": "Digiday Daily",
+    "address": "news@digiday.com",
+    "description": "Honest insights on the changes and challenges in digital media and marketing.",
+    "tags": ["digital media", "marketing", "advertising", "publishing", "ad tech", "media trends"],
+    "rss_feed": "https://digiday.com/feed/",
+    "website_url": "https://digiday.com/newsletters/"
+  },
+  {
+    "name": "MediaPost - Publications Today",
+    "address": "news@mediapost.com",
+    "description": "Daily newsletters covering various aspects of media, marketing, and advertising (e.g., MediaDailyNews, MarketingDaily).",
+    "tags": ["media", "marketing", "advertising", "digital media", "publishing", "research"],
+    "rss_feed": null,
+    "website_url": "https://www.mediapost.com/publications/"
+  },
+  {
+    "name": "MarketingProfs Today",
+    "address": "support@marketingprofs.com",
+    "description": "Actionable marketing insights, articles, training, and resources for modern marketers.",
+    "tags": ["marketing", "b2b marketing", "content marketing", "social media marketing", "email marketing", "marketing strategy"],
+    "rss_feed": "http://feeds.marketingprofs.com/marketingprofs",
+    "website_url": "https://www.marketingprofs.com/newsletters/"
+  },
+  {
+    "name": "Content Marketing Institute (CMI)",
+    "address": "email@contentinstitute.com",
+    "description": "Practical how-to advice on content marketing strategy, creation, and distribution.",
+    "tags": ["content marketing", "marketing strategy", "seo", "social media", "storytelling"],
+    "rss_feed": "https://contentmarketinginstitute.com/feed/",
+    "website_url": "https://contentmarketinginstitute.com/newsletter-subscription/"
+  },
+  {
+    "name": "Search Engine Land",
+    "address": "news@searchengineland.com",
+    "description": "Daily news and analysis on search engine marketing (SEM), search engine optimization (SEO), and paid search advertising.",
+    "tags": ["seo", "sem", "ppc", "search marketing", "google", "digital marketing"],
+    "rss_feed": "https://searchengineland.com/feed",
+    "website_url": "https://searchengineland.com/subscribe-our-newsletters"
+  },
+  {
+    "name": "Search Engine Journal (SEJ)",
+    "address": "editor@searchenginejournal.com",
+    "description": "Latest search news, SEO best practices, and digital marketing insights.",
+    "tags": ["seo", "digital marketing", "content marketing", "social media", "ppc", "search news"],
+    "rss_feed": "https://www.searchenginejournal.com/feed/",
+    "website_url": "https://www.searchenginejournal.com/subscribe/"
+  },
+  {
+    "name": "Moz Top 10",
+    "address": "help@moz.com",
+    "description": "A semi-monthly email newsletter sharing the 10 most valuable articles about SEO and online marketing.",
+    "tags": ["seo", "online marketing", "digital marketing", "content marketing", "link building", "curation"],
+    "rss_feed": "https://moz.com/blog/feed",
+    "website_url": "https://moz.com/top10"
+  },
+  {
+    "name": "Ahrefs Blog Newsletter",
+    "address": "support@ahrefs.com",
+    "description": "In-depth articles and tutorials on SEO, content marketing, and keyword research from Ahrefs.",
+    "tags": ["seo", "content marketing", "keyword research", "link building", "digital marketing", "tools"],
+    "rss_feed": "https://ahrefs.com/blog/feed/",
+    "website_url": "https://ahrefs.com/blog"
+  },
+  {
+    "name": "Backlinko by Brian Dean",
+    "address": "brian@backlinko.com",
+    "description": "Actionable SEO advice and link building strategies that get results.",
+    "tags": ["seo", "link building", "content marketing", "digital marketing", "traffic generation"],
+    "rss_feed": "https://backlinko.com/blog/feed",
+    "website_url": "https://backlinko.com/"
+  },
+  {
+    "name": "HubSpot Marketing Blog",
+    "address": "marketing@hubspot.com",
+    "description": "Comprehensive resource for marketers, covering inbound marketing, SEO, social media, content, and more.",
+    "tags": ["inbound marketing", "marketing", "seo", "social media", "content marketing", "sales", "email marketing"],
+    "rss_feed": "https://blog.hubspot.com/marketing/rss.xml",
+    "website_url": "https://blog.hubspot.com/marketing/subscribe"
+  },
+  {
+    "name": "Social Media Examiner",
+    "address": "help@socialmediaexaminer.com",
+    "description": "Helps businesses discover how to best use social media to connect with customers, drive traffic, and increase sales.",
+    "tags": ["social media marketing", "facebook marketing", "instagram marketing", "linkedin marketing", "content creation"],
+    "rss_feed": "https://www.socialmediaexaminer.com/feed/",
+    "website_url": "https://www.socialmediaexaminer.com/subscribe-2/"
+  },
+  {
+    "name": "Social Media Today - SM Dive",
+    "address": "news@socialmediatoday.com",
+    "description": "Daily insights and news on social media marketing trends, platforms, and best practices.",
+    "tags": ["social media marketing", "digital marketing", "social networks", "trends", "strategy"],
+    "rss_feed": "https://www.socialmediatoday.com/feeds/news/",
+    "website_url": "https://www.socialmediatoday.com/newsletter/"
+  }
+,
+  {
+    "name": "Buffer Social Media Blog",
+    "address": "hello@buffer.com",
+    "description": "Resources and insights on social media strategy, engagement, analytics, and tools from Buffer.",
+    "tags": ["social media marketing", "content strategy", "analytics", "social media tools", "branding"],
+    "rss_feed": "https://buffer.com/resources/rss/",
+    "website_url": "https://buffer.com/resources/"
+  },
+  {
+    "name": "Later Blog",
+    "address": "hello@later.com",
+    "description": "Tips, trends, and strategies for Instagram marketing, visual content, and social media scheduling.",
+    "tags": ["instagram marketing", "social media marketing", "visual content", "influencer marketing", "social media scheduling"],
+    "rss_feed": "https://later.com/blog/feed/",
+    "website_url": "https://later.com/blog/"
+  },
+  {
+    "name": "Hootsuite Blog",
+    "address": "community@hootsuite.com",
+    "description": "Social media marketing tips, trends, and best practices from the Hootsuite team.",
+    "tags": ["social media marketing", "social media management", "digital strategy", "content marketing", "analytics"],
+    "rss_feed": "https://blog.hootsuite.com/feed/",
+    "website_url": "https://blog.hootsuite.com/"
+  },
+  {
+    "name": "Sprout Social Insights",
+    "address": "insights@sproutsocial.com",
+    "description": "Data-driven insights and resources on social media marketing, customer care, and employee advocacy.",
+    "tags": ["social media marketing", "social listening", "customer service", "employee advocacy", "analytics", "data"],
+    "rss_feed": "https://sproutsocial.com/insights/feed/",
+    "website_url": "https://sproutsocial.com/insights/subscribe/"
+  },
+  {
+    "name": "eMarketer Daily",
+    "address": "newsletter@emarketer.com",
+    "description": "Daily insights and data on digital marketing, media, and commerce. (Now part of Insider Intelligence).",
+    "tags": ["digital marketing", "market research", "data", "media trends", "e-commerce", "advertising"],
+    "rss_feed": null,
+    "website_url": "https://www.insiderintelligence.com/newsletters/"
+  },
+  {
+    "name": "Gartner Marketing Newsletter",
+    "address": "gartner@gartner.com",
+    "description": "Research, insights, and advice for marketing leaders from Gartner.",
+    "tags": ["marketing strategy", "cmo", "digital marketing", "market research", "analytics", "gartner"],
+    "rss_feed": null,
+    "website_url": "https://www.gartner.com/en/marketing/insights/newsletters"
+  },
+  {
+    "name": "Forrester Marketing & Strategy Newsletter",
+    "address": "forrester@forrester.com",
+    "description": "Research and insights for marketing and strategy professionals from Forrester.",
+    "tags": ["marketing strategy", "customer experience", "digital transformation", "market research", "forrester"],
+    "rss_feed": null,
+    "website_url": "https://www.forrester.com/newsletters/"
+  },
+  {
+    "name": "McKinsey Insights",
+    "address": "insights@mckinsey.com",
+    "description": "Business and management insights from McKinsey & Company, covering strategy, operations, technology, and more.",
+    "tags": ["business strategy", "management", "leadership", "digital", "operations", "mckinsey"],
+    "rss_feed": "https://www.mckinsey.com/insights/rss.xml",
+    "website_url": "https://www.mckinsey.com/insights/subscribe"
+  },
+  {
+    "name": "BCG Henderson Institute",
+    "address": "bhi@bcg.com",
+    "description": "Ideas and inspiration from Boston Consulting Group on strategy, innovation, and business transformation.",
+    "tags": ["business strategy", "innovation", "leadership", "digital transformation", "bcg"],
+    "rss_feed": "https://www.bcg.com/bcg-henderson-institute/thought-leadership-ideas.rss",
+    "website_url": "https://www.bcg.com/bcg-henderson-institute/subscribe"
+  },
+  {
+    "name": "MIT Sloan Management Review",
+    "address": "smr-news@mit.edu",
+    "description": "Research-based insights and practical advice for business leaders on management, innovation, and technology.",
+    "tags": ["management", "leadership", "innovation", "strategy", "technology", "mit"],
+    "rss_feed": "https://sloanreview.mit.edu/feed/",
+    "website_url": "https://sloanreview.mit.edu/newsletter-subscription/"
+  },
+  {
+    "name": "strategy+business (PwC)",
+    "address": "enews@strategy-business.com",
+    "description": "Award-winning management magazine from PwC, offering insights on strategy, leadership, and global business.",
+    "tags": ["business strategy", "leadership", "management", "global business", "innovation", "pwc"],
+    "rss_feed": "https://www.strategy-business.com/rss/sb_rss_all.xml",
+    "website_url": "https://www.strategy-business.com/subscribe"
+  },
+  {
+    "name": "Deloitte Insights",
+    "address": "deloitteinsights@deloitte.com",
+    "description": "Research and analysis on a wide range of business issues, including technology, finance, and human capital.",
+    "tags": ["business", "technology", "finance", "human capital", "consulting", "deloitte", "strategy"],
+    "rss_feed": "https://www2.deloitte.com/us/en/insights.rss.html",
+    "website_url": "https://www2.deloitte.com/us/en/insights/subscriptions.html"
+  },
+  {
+    "name": "EY Insights",
+    "address": "eyinsights@ey.com",
+    "description": "Perspectives from EY on business transformation, risk, technology, and the global economy.",
+    "tags": ["business", "transformation", "risk management", "technology", "economy", "ey", "consulting"],
+    "rss_feed": null,
+    "website_url": "https://www.ey.com/en_gl/insights"
+  },
+  {
+    "name": "KPMG Insights",
+    "address": "insights@kpmg.com",
+    "description": "Global perspectives and insights from KPMG on business challenges and opportunities.",
+    "tags": ["business", "audit", "tax", "advisory", "technology", "kpmg", "consulting"],
+    "rss_feed": null,
+    "website_url": "https://home.kpmg/xx/en/home/insights.html"
+  },
+  {
+    "name": "CB Insights",
+    "address": "info@cbinsights.com",
+    "description": "Data-driven insights on private companies, venture capital, startups, and emerging tech trends.",
+    "tags": ["venture capital", "startups", "tech trends", "private equity", "data", "market research"],
+    "rss_feed": "https://www.cbinsights.com/research/feed/",
+    "website_url": "https://www.cbinsights.com/newsletter"
+  },
+  {
+    "name": "PitchBook News",
+    "address": "news@pitchbook.com",
+    "description": "Daily news and analysis on private capital markets, including venture capital, private equity, and M&A.",
+    "tags": ["venture capital", "private equity", "m&a", "finance", "startups", "market data"],
+    "rss_feed": "https://pitchbook.com/news/rss",
+    "website_url": "https://pitchbook.com/news/newsletters"
+  },
+  {
+    "name": "Crunchbase News",
+    "address": "news@crunchbase.com",
+    "description": "Reporting on venture capital, startups, and tech industry trends, powered by Crunchbase data.",
+    "tags": ["startups", "venture capital", "tech news", "funding", "data", "innovation"],
+    "rss_feed": "https://news.crunchbase.com/feed/",
+    "website_url": "https://news.crunchbase.com/subscribe/"
+  },
+  {
+    "name": "First Round Review",
+    "address": "review@firstround.com",
+    "description": "In-depth articles and advice for startups on building great companies, from First Round Capital.",
+    "tags": ["startups", "entrepreneurship", "product management", "engineering", "growth", "founder advice"],
+    "rss_feed": "https://review.firstround.com/feed.xml",
+    "website_url": "https://review.firstround.com/"
+  },
+  {
+    "name": "Andreessen Horowitz (a16z) Newsletter",
+    "address": "contact@a16z.com",
+    "description": "Insights on technology, innovation, and the future from the venture capital firm Andreessen Horowitz.",
+    "tags": ["venture capital", "tech", "innovation", "future", "startups", "a16z", "crypto", "bio"],
+    "rss_feed": "https://a16z.com/feed/",
+    "website_url": "https://a16z.com/newsletter-preferences/"
+  },
+  {
+    "name": "Sequoia Capital Insights",
+    "address": "insights@sequoiacap.com",
+    "description": "Perspectives and advice for founders and builders from Sequoia Capital.",
+    "tags": ["venture capital", "startups", "founder advice", "building companies", "innovation"],
+    "rss_feed": null,
+    "website_url": "https://www.sequoiacap.com/insights/"
+  },
+  {
+    "name": "Y Combinator Blog (via email)",
+    "address": "yc@ycombinator.com",
+    "description": "Essays, advice, and news for startup founders from Y Combinator.",
+    "tags": ["y combinator", "startups", "founder advice", "entrepreneurship", "venture capital"],
+    "rss_feed": "https://blog.ycombinator.com/feed/",
+    "website_url": "https://blog.ycombinator.com/"
+  },
+  {
+    "name": "Techstars Newsletter",
+    "address": "info@techstars.com",
+    "description": "News, insights, and opportunities from the Techstars global network for entrepreneurs.",
+    "tags": ["startups", "accelerator", "entrepreneurship", "innovation", "venture capital"],
+    "rss_feed": "https://www.techstars.com/feed",
+    "website_url": "https://www.techstars.com/newsletters"
+  },
+  {
+    "name": "500 Startups (now 500 Global)",
+    "address": "news@500.co",
+    "description": "Insights on global venture capital, startup ecosystems, and tech trends from 500 Global.",
+    "tags": ["venture capital", "startups", "global tech", "emerging markets", "accelerator"],
+    "rss_feed": "https://500.co/blog/feed",
+    "website_url": "https://500.co/subscribe"
+  },
+  {
+    "name": "AngelList Weekly",
+    "address": "team@angellist.com",
+    "description": "Curated list of top startup jobs, trending startups, and investment opportunities.",
+    "tags": ["startups", "jobs", "tech careers", "venture capital", "angel investing"],
+    "rss_feed": null,
+    "website_url": "https://angel.co/"
+  },
+  {
+    "name": "StrictlyVC",
+    "address": "connie@strictlyvc.com",
+    "description": "Daily newsletter by Connie Loizos covering venture capital deals, trends, and news. (Subscription for full access).",
+    "tags": ["venture capital", "startups", "tech deals", "finance", "silicon valley"],
+    "rss_feed": "https://www.strictlyvc.com/feed/",
+    "website_url": "https://www.strictlyvc.com/"
+  },
+  {
+    "name": "Term Sheet (Fortune)",
+    "address": "termsheet@fortune.com",
+    "description": "Daily newsletter on venture capital deals, private equity, and IPOs from Fortune Magazine.",
+    "tags": ["venture capital", "private equity", "ipo", "deals", "finance", "startups"],
+    "rss_feed": null,
+    "website_url": "https://fortune.com/newsletters/termsheet"
+  },
+  {
+    "name": "Axios Pro Rata",
+    "address": "prorata@axios.com",
+    "description": "Dan Primack's daily newsletter on deals, dealmakers, and market trends in PE, VC, and M&A.",
+    "tags": ["venture capital", "private equity", "m&a", "deals", "finance", "business news"],
+    "rss_feed": "https://api.axios.com/feed/ কর্মসূচী/prorata",
+    "website_url": "https://www.axios.com/newsletters/axios-pro-rata"
+  },
+  {
+    "name": "John G. Gannon Blog (VC jobs)",
+    "address": "john@johngannonblog.com",
+    "description": "Curated list of job opportunities in venture capital and private equity.",
+    "tags": ["venture capital jobs", "private equity jobs", "finance careers", "job board"],
+    "rss_feed": "https://johngannonblog.com/feed/",
+    "website_url": "https://johngannonblog.com/"
+  },
+  {
+    "name": "PE Hub Wire",
+    "address": "customerservice@peimedia.com",
+    "description": "News and analysis on private equity deals, fundraising, and people moves.",
+    "tags": ["private equity", "deals", "finance", "buyouts", "fundraising"],
+    "rss_feed": "https://www.pehub.com/feed/",
+    "website_url": "https://www.pehub.com/buyouts-magazine-private-equity-international-newsletters/"
+  },
+  {
+    "name": "Buyouts Insider",
+    "address": "customerservice@peimedia.com",
+    "description": "News and intelligence for private equity professionals, focusing on North American LBOs.",
+    "tags": ["private equity", "lbo", "buyouts", "finance", "deals", "north america"],
+    "rss_feed": null,
+    "website_url": "https://www.pehub.com/buyouts-magazine-private-equity-international-newsletters/"
+  },
+  {
+    "name": "VentureBeat - The DeanBeat",
+    "address": "deanbeat@venturebeat.com",
+    "description": "Dean Takahashi's weekly insights on the game industry, tech, and startups.",
+    "tags": ["gaming", "tech", "startups", "venture capital", "vr", "ar", "metaverse"],
+    "rss_feed": "https://venturebeat.com/category/games/deanbeat/feed/",
+    "website_url": "https://venturebeat.com/newsletters/"
+  },
+  {
+    "name": "GamesIndustry.biz Daily",
+    "address": "news@gamesindustry.biz",
+    "description": "The latest news, analysis, and job opportunities in the global video games industry.",
+    "tags": ["video games", "gaming industry", "game development", "esports", "business"],
+    "rss_feed": "http://www.gamesindustry.biz/rss/gamesindustry_news_feed.rss",
+    "website_url": "https://www.gamesindustry.biz/newsletters"
+  },
+  {
+    "name": "Polygon Patch Notes",
+    "address": "newsletters@polygon.com",
+    "description": "Video game news, reviews, and features from Polygon.",
+    "tags": ["video games", "gaming", "reviews", "esports", "pc gaming", "console gaming"],
+    "rss_feed": "https://www.polygon.com/rss/index.xml",
+    "website_url": "https://www.polygon.com/pages/newsletters"
+  },
+  {
+    "name": "Kotaku Daily",
+    "address": "tips@kotaku.com",
+    "description": "Video game news, reviews, culture, and humor from Kotaku.",
+    "tags": ["video games", "gaming", "reviews", "esports", "culture", "pc gaming"],
+    "rss_feed": "https://kotaku.com/rss",
+    "website_url": "https://kotaku.com/"
+  },
+  {
+    "name": "IGN Daily Fix",
+    "address": "newsletter@ign.com",
+    "description": "Daily roundup of the biggest news in games, movies, TV, and comics from IGN.",
+    "tags": ["video games", "movies", "tv", "comics", "entertainment", "reviews"],
+    "rss_feed": "https://feeds.ign.com/ign/all",
+    "website_url": "https://www.ign.com/newsletters"
+  },
+  {
+    "name": "GameSpot Daily",
+    "address": "news@gamespot.com",
+    "description": "Daily video game news, reviews, previews, and videos from GameSpot.",
+    "tags": ["video games", "gaming", "reviews", "pc gaming", "console gaming", "esports"],
+    "rss_feed": "https://www.gamespot.com/feeds/mashup/",
+    "website_url": "https://www.gamespot.com/newsletters/"
+  },
+  {
+    "name": "Rock Paper Shotgun - The Sunday Papers",
+    "address": "contact@rockpapershotgun.com",
+    "description": "A weekly roundup of PC gaming news, reviews, and features. (And other newsletters too).",
+    "tags": ["pc gaming", "video games", "reviews", "indie games", "strategy games"],
+    "rss_feed": "http://feeds.feedburner.com/RockPaperShotgun",
+    "website_url": "https://www.rockpapershotgun.com/info/newsletter"
+  },
+  {
+    "name": "Eurogamer Daily",
+    "address": "contact@eurogamer.net",
+    "description": "Video game news, reviews, and features with a focus on European gaming scene but global coverage.",
+    "tags": ["video games", "gaming", "reviews", "pc gaming", "console gaming", "european gaming"],
+    "rss_feed": "https://www.eurogamer.net/?format=rss",
+    "website_url": "https://www.eurogamer.net/newsletter"
+  },
+  {
+    "name": "MasterClass Moments",
+    "address": "support@masterclass.com",
+    "description": "Inspiration and insights from world-class instructors on MasterClass.",
+    "tags": ["learning", "education", "skills", "creativity", "personal development", "online courses"],
+    "rss_feed": null,
+    "website_url": "https://www.masterclass.com/"
+  },
+  {
+    "name": "Coursera Learner Newsletter",
+    "address": "no-reply@coursera.org",
+    "description": "Updates on new courses, specializations, and learning opportunities from Coursera.",
+    "tags": ["online learning", "education", "courses", "skills", "professional development", "university"],
+    "rss_feed": null,
+    "website_url": "https://www.coursera.org/"
+  },
+  {
+    "name": "edX Newsletter",
+    "address": "info@edx.org",
+    "description": "Discover new courses, programs, and learning paths from edX and its university partners.",
+    "tags": ["online learning", "education", "courses", "university", "professional development", "moocs"],
+    "rss_feed": null,
+    "website_url": "https://www.edx.org/"
+  },
+  {
+    "name": "Udemy Deals & News",
+    "address": "support@udemy.com",
+    "description": "Information on course sales, new instructors, and learning trends on Udemy.",
+    "tags": ["online learning", "courses", "skills", "deals", "personal development", "professional development"],
+    "rss_feed": null,
+    "website_url": "https://www.udemy.com/"
+  },
+  {
+    "name": "Skillshare Digest",
+    "address": "help@skillshare.com",
+    "description": "Creative class recommendations, student projects, and learning inspiration from Skillshare.",
+    "tags": ["online learning", "creative skills", "design", "art", "photography", "freelance"],
+    "rss_feed": null,
+    "website_url": "https://www.skillshare.com/"
+  },
+  {
+    "name": "Khan Academy Newsletter",
+    "address": "info@khanacademy.org",
+    "description": "Updates for learners, teachers, and parents on new content and features from Khan Academy.",
+    "tags": ["education", "learning", "k-12", "math", "science", "free education", "non-profit"],
+    "rss_feed": null,
+    "website_url": "https://www.khanacademy.org/signup"
+  },
+  {
+    "name": "Duolingo Progress Report",
+    "address": "duolingo@duolingo.com",
+    "description": "Personalized language learning tips, progress updates, and motivation from Duolingo.",
+    "tags": ["language learning", "education", "apps", "personal development", "polyglot"],
+    "rss_feed": null,
+    "website_url": "https://www.duolingo.com/"
+  },
+  {
+    "name": "Babbel Newsletter",
+    "address": "support@babbel.com",
+    "description": "Language learning tips, cultural insights, and special offers from Babbel.",
+    "tags": ["language learning", "education", "apps", "travel", "culture"],
+    "rss_feed": null,
+    "website_url": "https://www.babbel.com/"
+  },
+  {
+    "name": "Rosetta Stone Newsletter",
+    "address": "news@rosettastone.com",
+    "description": "Language learning resources, product updates, and promotional offers from Rosetta Stone.",
+    "tags": ["language learning", "education", "software", "apps", "travel"],
+    "rss_feed": null,
+    "website_url": "https://www.rosettastone.com/"
+  },
+  {
+    "name": "Memrise Memo",
+    "address": "hello@memrise.com",
+    "description": "Fun and effective language learning tips, new course features, and community highlights.",
+    "tags": ["language learning", "vocabulary", "apps", "spaced repetition", "education"],
+    "rss_feed": null,
+    "website_url": "https://www.memrise.com/"
+  },
+  {
+    "name": "The Creative Independent",
+    "address": "hello@thecreativeindependent.com",
+    "description": "A resource of emotional and practical guidance for creative people. Published by Kickstarter.",
+    "tags": ["creativity", "art", "writing", "music", "film", "advice", "kickstarter"],
+    "rss_feed": "https://thecreativeindependent.com/feed/rss/",
+    "website_url": "https://thecreativeindependent.com/subscribe/"
+  },
+  {
+    "name": "Kickstarter Reads",
+    "address": "hello@kickstarter.com",
+    "description": "A weekly roundup of inspiring stories, projects, and ideas from the Kickstarter community.",
+    "tags": ["crowdfunding", "creativity", "projects", "innovation", "art", "design", "tech"],
+    "rss_feed": "https://www.kickstarter.com/blog.atom",
+    "website_url": "https://www.kickstarter.com/newsletters"
+  },
+  {
+    "name": "Patreon Blog Newsletter",
+    "address": "hello@patreon.com",
+    "description": "Tips for creators on growing their audience, engaging patrons, and monetizing their work.",
+    "tags": ["creator economy", "monetization", "artists", "musicians", "writers", "podcasters"],
+    "rss_feed": "https://blog.patreon.com/rss/",
+    "website_url": "https://blog.patreon.com/"
+  },
+  {
+    "name": "Substack Reads",
+    "address": "hello@substack.com",
+    "description": "A selection of notable posts and writers from the Substack network.",
+    "tags": ["newsletters", "writing", "journalism", "independent publishing", "creator economy", "substack"],
+    "rss_feed": null,
+    "website_url": "https://on.substack.com/"
+  },
+  {
+    "name": "Medium Daily Digest",
+    "address": "yourfriends@medium.com",
+    "description": "Personalized selection of stories from Medium based on your interests and reading history.",
+    "tags": ["articles", "blogging", "writing", "ideas", "stories", "curation", "medium"],
+    "rss_feed": null,
+    "website_url": "https://medium.com/"
+  },
+  {
+    "name": "NPR Politics Podcast Newsletter",
+    "address": "nprpolitics@npr.org",
+    "description": "Weekly insights and behind-the-scenes from the NPR Politics Podcast team.",
+    "tags": ["politics", "us politics", "elections", "npr", "podcasts", "news"],
+    "rss_feed": null,
+    "website_url": "https://www.npr.org/podcasts/510310/npr-politics-podcast"
+  },
+  {
+    "name": "The Daily (NYT Podcast) Newsletter",
+    "address": "thedaily@nytimes.com",
+    "description": "What to listen to from The Daily podcast and other audio journalism from The New York Times.",
+    "tags": ["podcasts", "news", "current events", "nyt", "journalism", "audio"],
+    "rss_feed": null,
+    "website_url": "https://www.nytimes.com/column/the-daily"
+  },
+  {
+    "name": "Podnews Weekly Review",
+    "address": "updates@podnews.net",
+    "description": "A weekly summary of news about the podcasting industry, for podcasters and industry professionals.",
+    "tags": ["podcasting", "audio industry", "podcast news", "media", "tech"],
+    "rss_feed": "https://podnews.net/rss",
+    "website_url": "https://podnews.net/"
+  },
+  {
+    "name": "Hot Pod by Ariel Shapiro (The Verge)",
+    "address": "ariel.shapiro@theverge.com",
+    "description": "Insider news, analysis, and commentary on the podcasting industry.",
+    "tags": ["podcasting", "audio industry", "media business", "news", "analysis"],
+    "rss_feed": "https://www.theverge.com/rss/ariel-shapiro/index.xml",
+    "website_url": "https://www.theverge.com/authors/ariel-shapiro"
+  },
+  {
+    "name": "Podcast Pontifications by Evo Terra",
+    "address": "evo@podcastpontifications.com",
+    "description": "Short, daily episodes and articles with insights to make podcasting better.",
+    "tags": ["podcasting", "podcast strategy", "audio", "content creation", "advice"],
+    "rss_feed": "https://podcastpontifications.com/rss",
+    "website_url": "https://podcastpontifications.com/"
+  },
+  {
+    "name": "TED Talks Daily Newsletter",
+    "address": "news@ted.com",
+    "description": "Get the latest TED Talks, news from the TED community, and ideas worth spreading.",
+    "tags": ["ted talks", "ideas", "inspiration", "education", "innovation", "public speaking"],
+    "rss_feed": "https://www.ted.com/feeds/talks.rss",
+    "website_url": "https://www.ted.com/newsletter"
+  },
+  {
+    "name": "Big Think",
+    "address": "newsletter@bigthink.com",
+    "description": "Articles and videos featuring expert insights on science, technology, philosophy, and culture.",
+    "tags": ["ideas", "critical thinking", "science", "philosophy", "future", "education"],
+    "rss_feed": "https://bigthink.com/feed/",
+    "website_url": "https://bigthink.com/newsletter/"
+  },
+  {
+    "name": "The School of Life",
+    "address": "info@theschooloflife.com",
+    "description": "Developing emotional intelligence through ideas from philosophy, psychology, literature, and art.",
+    "tags": ["emotional intelligence", "philosophy", "psychology", "self-improvement", "well-being", "relationships"],
+    "rss_feed": "https://www.theschooloflife.com/blog/feed/",
+    "website_url": "https://www.theschooloflife.com/about-us/newsletter/"
+  },
+  {
+    "name": "Psychology Today - Here to Help",
+    "address": "letters@psychologytoday.com",
+    "description": "Insights and articles on mental health, human behavior, relationships, and well-being.",
+    "tags": ["psychology", "mental health", "relationships", "self-help", "therapy", "human behavior"],
+    "rss_feed": "https://www.psychologytoday.com/us/front/feed",
+    "website_url": "https://www.psychologytoday.com/us/newsletters"
+  },
+  {
+    "name": "Greater Good Magazine (UC Berkeley)",
+    "address": "greater@berkeley.edu",
+    "description": "Science-based insights for a meaningful life. Covers happiness, gratitude, mindfulness, and compassion.",
+    "tags": ["positive psychology", "happiness", "mindfulness", "well-being", "compassion", "gratitude", "science"],
+    "rss_feed": "https://greatergood.berkeley.edu/feed",
+    "website_url": "https://greatergood.berkeley.edu/newsletter"
+  },
+  {
+    "name": "Headspace - The Orange Dot",
+    "address": "help@headspace.com",
+    "description": "Mindfulness tips, meditation guidance, and articles on mental well-being from Headspace.",
+    "tags": ["mindfulness", "meditation", "mental health", "stress reduction", "sleep", "well-being"],
+    "rss_feed": "https://www.headspace.com/blog/feed/",
+    "website_url": "https://www.headspace.com/"
+  },
+  {
+    "name": "Calm - Daily Calm",
+    "address": "support@calm.com",
+    "description": "Daily meditation prompts, sleep stories, and mindfulness exercises from Calm.",
+    "tags": ["meditation", "mindfulness", "sleep", "relaxation", "mental well-being", "stress relief"],
+    "rss_feed": null,
+    "website_url": "https://www.calm.com/"
+  },
+  {
+    "name": "The New York Review of Books Newsletter",
+    "address": "letters@nybooks.com",
+    "description": "Essays and reviews on literature, culture, politics, and ideas from The New York Review of Books.",
+    "tags": ["literature", "culture", "politics", "essays", "book reviews", "intellectual"],
+    "rss_feed": "https://www.nybooks.com/feed/",
+    "website_url": "https://www.nybooks.com/newsletter/"
+  },
+  {
+    "name": "London Review of Books Newsletter",
+    "address": "subs@lrb.co.uk",
+    "description": "Long-form essays and reviews on literature, politics, history, and the arts.",
+    "tags": ["literature", "essays", "politics", "history", "arts", "book reviews", "intellectual"],
+    "rss_feed": "https://www.lrb.co.uk/feed/rss",
+    "website_url": "https://www.lrb.co.uk/newsletters"
+  },
+  {
+    "name": "Times Literary Supplement (TLS) Newsletter",
+    "address": "letters@the-tls.co.uk",
+    "description": "Literary criticism, essays, poems, and features from the TLS.",
+    "tags": ["literature", "book reviews", "essays", "poetry", "culture", "history"],
+    "rss_feed": "https://www.the-tls.co.uk/feed/",
+    "website_url": "https://www.the-tls.co.uk/newsletter-sign-up/"
+  },
+  {
+    "name": "Bookforum",
+    "address": "circulation@bookforum.com",
+    "description": "Reviews of new books, author interviews, and essays on contemporary literature and culture. (Publication status may vary).",
+    "tags": ["book reviews", "literature", "culture", "art", "essays", "author interviews"],
+    "rss_feed": "https://www.bookforum.com/rss.xml",
+    "website_url": "https://www.bookforum.com/"
+  },
+  {
+    "name": "Publishers Weekly - PW Daily",
+    "address": "newsletters@publishersweekly.com",
+    "description": "Daily news, reviews, and insights for the book publishing industry.",
+    "tags": ["publishing", "books", "book industry", "authors", "literary agents", "book reviews"],
+    "rss_feed": "http://www.publishersweekly.com/pw/feeds/index.html.xml",
+    "website_url": "https://www.publishersweekly.com/pw/email-subscriptions/index.html"
+  },
+  {
+    "name": "Shelf Awareness",
+    "address": "news@shelf-awareness.com",
+    "description": "Daily newsletters for booksellers and book lovers, featuring book news, reviews, and author interviews.",
+    "tags": ["books", "publishing", "bookstores", "reading", "authors", "book reviews"],
+    "rss_feed": "https://www.shelf-awareness.com/sa.xml",
+    "website_url": "https://www.shelf-awareness.com/sa/newsletter.html"
+  },
+  {
+    "name": "Electric Eel (from Electric Lit)",
+    "address": "eel@electricliterature.com",
+    "description": "A weekly newsletter with book recommendations, literary links, and essays.",
+    "tags": ["literature", "books", "reading", "essays", "book recommendations", "writing"],
+    "rss_feed": null,
+    "website_url": "https://electricliterature.com/sign-up-for-our-newsletter/"
+  },
+  {
+    "name": "Tor.com Newsletter",
+    "address": "newsletter@tor.com",
+    "description": "Science fiction and fantasy news, original fiction, art, and commentary from Tor.com.",
+    "tags": ["science fiction", "fantasy", "books", "short stories", "sff", "speculative fiction"],
+    "rss_feed": "https://www.tor.com/feed/",
+    "website_url": "https://www.tor.com/newsletter-signup/"
+  },
+  {
+    "name": "Clarkesworld Magazine",
+    "address": "editors@clarkesworldmagazine.com",
+    "description": "Monthly science fiction and fantasy magazine featuring original fiction, articles, and interviews.",
+    "tags": ["science fiction", "fantasy", "short stories", "magazine", "speculative fiction"],
+    "rss_feed": "http://clarkesworldmagazine.com/feed/",
+    "website_url": "http://clarkesworldmagazine.com/newsletter/"
+  },
+  {
+    "name": "Locus Online News",
+    "address": "locus@locusmag.com",
+    "description": "News, reviews, and resources for the science fiction, fantasy, and horror fields.",
+    "tags": ["science fiction", "fantasy", "horror", "publishing", "sff news", "awards"],
+    "rss_feed": "https://locusmag.com/feed/",
+    "website_url": "https://locusmag.com/category/online-news/"
+  },
+  {
+    "name": "Uncanny Magazine",
+    "address": "uncannymagazine@gmail.com",
+    "description": "Bi-monthly science fiction and fantasy magazine featuring passionate, diverse, and personal stories.",
+    "tags": ["science fiction", "fantasy", "short stories", "poetry", "essays", "speculative fiction", "diversity"],
+    "rss_feed": "https://uncannymagazine.com/feed/",
+    "website_url": "https://uncannymagazine.com/subscribe/"
+  },
+  {
+    "name": "Apex Magazine",
+    "address": "info@apex-magazine.com",
+    "description": "Magazine of dark and spectacular science fiction, fantasy, and horror.",
+    "tags": ["science fiction", "fantasy", "horror", "dark fiction", "short stories", "speculative fiction"],
+    "rss_feed": "https://apex-magazine.com/feed/",
+    "website_url": "https://apex-magazine.com/product/newsletter/"
+  },
+  {
+    "name": "Strange Horizons",
+    "address": "editors@strangehorizons.com",
+    "description": "Weekly magazine of speculative fiction, poetry, reviews, and essays.",
+    "tags": ["speculative fiction", "science fiction", "fantasy", "poetry", "reviews", "essays", "sff"],
+    "rss_feed": "http://strangehorizons.com/feed/",
+    "website_url": "http://strangehorizons.com/submit/subscribe/"
+  },
+  {
+    "name": "Lightspeed Magazine",
+    "address": "editors@lightspeedmagazine.com",
+    "description": "Monthly science fiction and fantasy magazine featuring original fiction and reprints.",
+    "tags": ["science fiction", "fantasy", "short stories", "magazine", "speculative fiction"],
+    "rss_feed": "http://www.lightspeedmagazine.com/feed/",
+    "website_url": "http://www.lightspeedmagazine.com/subscribe/"
+  },
+  {
+    "name": "Nightmare Magazine",
+    "address": "editors@nightmare-magazine.com",
+    "description": "Monthly horror and dark fantasy magazine featuring original fiction and reprints.",
+    "tags": ["horror", "dark fantasy", "short stories", "magazine", "fiction"],
+    "rss_feed": "http://www.nightmare-magazine.com/feed/",
+    "website_url": "http://www.nightmare-magazine.com/subscribe/"
+  },
+  {
+    "name": "The Rumpus",
+    "address": "editors@therumpus.net",
+    "description": "Online literary magazine featuring essays, reviews, interviews, poetry, and comics.",
+    "tags": ["literature", "essays", "reviews", "interviews", "poetry", "comics", "culture"],
+    "rss_feed": "https://therumpus.net/feed/",
+    "website_url": "https://therumpus.net/newsletters/"
+  },
+  {
+    "name": "Guernica Magazine",
+    "address": "info@guernicamag.com",
+    "description": "An award-winning non-profit magazine focused on the intersection of art and politics.",
+    "tags": ["art", "politics", "literature", "essays", "fiction", "poetry", "interviews", "global issues"],
+    "rss_feed": "https://www.guernicamag.com/feed/",
+    "website_url": "https://www.guernicamag.com/subscribe/"
+  },
+  {
+    "name": "n+1 Magazine",
+    "address": "editors@nplusonemag.com",
+    "description": "Print and digital magazine of literature, culture, and politics.",
+    "tags": ["literature", "culture", "politics", "essays", "fiction", "criticism", "intellectual"],
+    "rss_feed": "https://nplusonemag.com/feed/",
+    "website_url": "https://nplusonemag.com/subscribe/"
+  },
+  {
+    "name": "The Believer Magazine",
+    "address": "editors@believermag.com",
+    "description": "Bimonthly literature, arts, and culture magazine. Known for its interviews, essays, and unique design. (Publication status may vary).",
+    "tags": ["literature", "arts", "culture", "essays", "interviews", "comics", "design"],
+    "rss_feed": "https://believermag.com/feed/",
+    "website_url": "https://believermag.com/"
+  },
+  {
+    "name": "McSweeney's Internet Tendency",
+    "address": "letters@mcsweeneys.net",
+    "description": "Daily humor, essays, and short fiction. Known for its witty and absurd content.",
+    "tags": ["humor", "satire", "fiction", "essays", "comedy", "writing", "literature"],
+    "rss_feed": "https://www.mcsweeneys.net/articles/feed",
+    "website_url": "https://www.mcsweeneys.net/pages/email-newsletter"
+  },
+  {
+    "name": "The Onion",
+    "address": "publicrelations@theonion.com",
+    "description": "America's finest news source. Satirical news articles, videos, and images.",
+    "tags": ["satire", "humor", "news parody", "comedy", "politics", "culture"],
+    "rss_feed": "https://www.theonion.com/rss",
+    "website_url": "https://www.theonion.com/"
+  },
+  {
+    "name": "Reductress",
+    "address": "editors@reductress.com",
+    "description": "Satirical women's magazine, parodying clickbait headlines and lifestyle content.",
+    "tags": ["satire", "humor", "feminism", "women", "comedy", "parody"],
+    "rss_feed": "https://reductress.com/feed/",
+    "website_url": "https://reductress.com/newsletter/"
+  },
+  {
+    "name": "The Hard Times",
+    "address": "info@thehardtimes.net",
+    "description": "Satirical news site focusing on punk, hardcore, and alternative music culture.",
+    "tags": ["satire", "humor", "punk rock", "hardcore", "music", "comedy", "subculture"],
+    "rss_feed": "https://thehardtimes.net/feed/",
+    "website_url": "https://thehardtimes.net/subscribe/"
+  },
+  {
+    "name": "xkcd (via email, often unofficial)",
+    "address": "news@xkcd.com",
+    "description": "A webcomic of romance, sarcasm, math, and language. Email subscriptions are often third-party.",
+    "tags": ["webcomic", "humor", "math", "science", "tech", "nerd culture", "comics"],
+    "rss_feed": "https://xkcd.com/atom.xml",
+    "website_url": "https://xkcd.com/"
+  },
+  {
+    "name": "The Nib",
+    "address": "editors@thenib.com",
+    "description": "Political cartoons, comics journalism, and graphic storytelling. (Now primarily a book publisher, newsletter may reflect this).",
+    "tags": ["comics", "political cartoons", "graphic journalism", "satire", "social commentary", "art"],
+    "rss_feed": "https://thenib.com/feed",
+    "website_url": "https://thenib.com/newsletter/"
+  },
+  {
+    "name": "GoComics",
+    "address": "support@gocomics.com",
+    "description": "Daily updates from popular comic strips like Calvin and Hobbes, Garfield, Peanuts, etc.",
+    "tags": ["comics", "comic strips", "humor", "classic comics", "cartoons"],
+    "rss_feed": null,
+    "website_url": "https://www.gocomics.com/"
+  },
+  {
+    "name": "Poorly Drawn Lines Newsletter",
+    "address": "reza@poorlydrawnlines.com",
+    "description": "Updates from the webcomic Poorly Drawn Lines by Reza Farazmand.",
+    "tags": ["webcomic", "humor", "absurdist", "comics", "art"],
+    "rss_feed": "http://feeds.feedburner.com/PoorlyDrawnLines",
+    "website_url": "http://poorlydrawnlines.com/newsletter/"
+  },
+  {
+    "name": "The Oatmeal Newsletter",
+    "address": "matthew@theoatmeal.com",
+    "description": "Updates from Matthew Inman, creator of The Oatmeal webcomic.",
+    "tags": ["webcomic", "humor", "comics", "cats", "science", "grammar"],
+    "rss_feed": "http://feeds.feedburner.com/oatmealfeed",
+    "website_url": "https://theoatmeal.com/"
+  }
+]

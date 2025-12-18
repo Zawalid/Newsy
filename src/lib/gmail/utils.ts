@@ -24,7 +24,7 @@ export const extractAddressInfo = (from: string): AddressBody => {
     // Use domain as name if no better name is available
     name = address.split('@')[0];
   } else {
-    return { name: '', address: '' };
+    return { name: '', address: 'no-sender@unknown' };
   }
 
   // Clean up escaped quotes in names

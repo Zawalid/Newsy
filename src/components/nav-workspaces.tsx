@@ -31,7 +31,7 @@ export function NavWorkspaces({
   }[]
 }) {
   return (
-    <SidebarGroup>
+    <SidebarGroup className='opacity-30'>
       <SidebarGroupLabel>Workspaces</SidebarGroupLabel>
       <SidebarGroupContent>
         <SidebarMenu>
