@@ -5,7 +5,7 @@ interface APIError {
     message: string;
     code: number;
     type?: string;
-    details?: any;
+    details?: Record<string, unknown>;
   };
 }
 

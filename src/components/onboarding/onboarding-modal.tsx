@@ -26,8 +26,8 @@ const SCAN_INITIATION_STEP_NUMBER = TOTAL_FEATURE_STEPS + 1;
 
 const contentVariants = {
   hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: 'easeOut' } },
-  exit: { opacity: 0, y: -20, transition: { duration: 0.3, ease: 'easeIn' } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: 'easeOut' as const } },
+  exit: { opacity: 0, y: -20, transition: { duration: 0.3, ease: 'easeIn' as const } },
 };
 
 export default function OnboardingModal() {
@@ -86,12 +86,7 @@ export default function OnboardingModal() {
     if (isScanning) cancelScan();
     resetScan();
     setIsOpen(false);
-    try {
-      await markScanAsSkippedDuringOnboarding();
-    } catch (error) {
-      console.error('Failed to mark scan as skipped:', error);
-    }
-
+    await markScanAsSkippedDuringOnboarding().catch(() => {});
     router.replace('/app/newsletters');
   }, [isScanning, cancelScan, resetScan, router]);
 
@@ -114,11 +109,7 @@ export default function OnboardingModal() {
           onViewNewsletters={async () => {
             resetScan();
             setIsOpen(false);
-            try {
-              await markOnboardingFlowCompleted();
-            } catch (error) {
-              console.error('Failed to mark onboarding as completed:', error);
-            }
+            await markOnboardingFlowCompleted().catch(() => {});
             router.replace('/app/newsletters');
           }}
         />

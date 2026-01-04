@@ -13,7 +13,6 @@ export async function markOnboardingFlowCompleted() {
     await db.update(users).set({ hasOnboarded: true }).where(eq(users.id, userId));
     return { success: true };
   } catch (error) {
-    console.error('Error marking onboarding as completed:', error);
     return {
       success: false,
       error: error instanceof Error ? error.message : 'Failed to update onboarding status',
@@ -30,7 +29,6 @@ export async function markScanAsSkippedDuringOnboarding() {
 
     return { success: true };
   } catch (error) {
-    console.error('Error marking scan as skipped:', error);
     return {
       success: false,
       error: error instanceof Error ? error.message : 'Failed to mark scan as skipped',

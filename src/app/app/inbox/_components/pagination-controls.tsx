@@ -24,8 +24,7 @@ export default function PaginationControls({
       try {
         const parsedHistory = JSON.parse(storedHistory) as string[];
         setPageHistory(parsedHistory);
-      } catch (err) {
-        console.error("Error parsing stored page history:", err);
+      } catch {
         setPageHistory([]);
       }
     } else {

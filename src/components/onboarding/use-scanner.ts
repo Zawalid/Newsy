@@ -119,8 +119,7 @@ export const useScanner = () => {
         try {
           const data = JSON.parse(event.data);
           onDataReceived(data);
-        } catch (e) {
-          console.log(e);
+        } catch {
           handleError('We had trouble processing the scan results. Please refresh the page and try again.');
         }
       });
@@ -132,8 +131,7 @@ export const useScanner = () => {
       try {
         const data = JSON.parse(event.data);
         handleError(data.message || 'There was an issue with your scan. Please try again later.');
-      } catch (e) {
-        console.log(e);
+      } catch {
         handleError('We encountered an unexpected error. Please refresh the page and try again.');
       }
     });

@@ -29,7 +29,7 @@ export const filterObject = <T>(obj: T, keys: (keyof T)[], keysType: 'include' |
 };
 
 export const usesTauri = () => {
-  return typeof (window as any).__TAURI_INTERNALS__ !== 'undefined';
+  return '__TAURI_INTERNALS__' in window;
 };
 
 export const sanitize = (html: string) => DOMPurify.sanitize(html);

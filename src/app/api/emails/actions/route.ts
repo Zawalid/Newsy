@@ -48,7 +48,8 @@ export async function POST(req: NextRequest) {
     }
 
     return NextResponse.json({ success: true });
-  } catch (error: any) {
-    return NextResponse.json({ success: false, error: { message: error.message, code: 500 } }, { status: 500 });
+  } catch (error: unknown) {
+    const message = error instanceof Error ? error.message : 'An unexpected error occurred';
+    return NextResponse.json({ success: false, error: { message, code: 500 } }, { status: 500 });
   }
 }

@@ -12,11 +12,12 @@ export async function fetchAPI<T>(url: string, options?: RequestInit): Promise<A
 
     // Our API always returns either {success: true, data: ...} or {success: false, error: ...}
     return result;
-  } catch (error: any) {
+  } catch (error: unknown) {
     // Handle network errors or JSON parsing errors
+    const message = error instanceof Error ? error.message : 'Network error';
     return {
       success: false,
-      error: { message: error.message || 'Network error', code: 500, type: 'NetworkError' },
+      error: { message, code: 500, type: 'NetworkError' },
     };
   }
 }

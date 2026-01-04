@@ -68,7 +68,7 @@ export default function EmailBody({ body }: { body: Email['body'] }) {
   if (body.text)
     return (
       <div
-        dangerouslySetInnerHTML={{ __html: formatEmailText(body.text || '') }}
+        dangerouslySetInnerHTML={{ __html: sanitize(formatEmailText(body.text || '')) }}
         className='text-muted-foreground p-4 text-base leading-relaxed break-words whitespace-pre-wrap'
       ></div>
     );

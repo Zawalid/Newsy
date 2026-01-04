@@ -6,6 +6,7 @@ import { getGmailClient } from '@/lib/gmail/client';
 import { fetchEmailMetadataOnly } from '@/lib/gmail/operations';
 import { getFaviconFromAddress, getWebsiteUrlFromAddress, isNewsletter } from '@/lib/gmail/utils';
 import { DEFAULT_GMAIL_LIST_PAGE_SIZE, DEFAULT_CHUNK_SIZE } from '@/utils/constants';
+import { getUserIdFromSession } from '@/lib/auth';
 
 const chunkArray = <T>(arr: T[], size: number): T[][] =>
   Array.from({ length: Math.ceil(arr.length / size) }, (_, i) => arr.slice(i * size, i * size + size));
@@ -45,6 +46,15 @@ const buildGmailQueryString = (categories?: ScanSettings['categories'] | null): 
 };
 
 export async function POST(request: NextRequest) {
+  const userId = await getUserIdFromSession();
+
+  if (!userId) {
+    return NextResponse.json(
+      { success: false, error: { message: 'Unauthorized', code: 401 } },
+      { status: 401 }
+    );
+  }
+
   const { jobId } = await request.json();
 
   if (!jobId || isNaN(parseInt(jobId))) {
@@ -63,13 +73,6 @@ export async function POST(request: NextRequest) {
       .returning();
 
     if (updatedJobs.length === 0) {
-      // Could be already processing, completed, failed, or non-existent
-      console.log(`Job ${jobId} not found or not in PENDING state. Skipping processing.`);
-      const currentJob = await db.query.scanJobs.findFirst({
-        where: eq(scanJobs.id, jobId),
-        columns: { status: true },
-      });
-      console.log(`Current status of job ${jobId}: ${currentJob?.status || 'Not Found'}`);
       return NextResponse.json(
         {
           success: false,
@@ -79,6 +82,14 @@ export async function POST(request: NextRequest) {
       );
     }
     job = updatedJobs[0];
+
+    // Verify job belongs to the authenticated user
+    if (job.userId !== userId) {
+      return NextResponse.json(
+        { success: false, error: { message: 'Unauthorized', code: 403 } },
+        { status: 403 }
+      );
+    }
 
     if (!job.startedAt) {
       job = (await db.update(scanJobs).set({ startedAt: new Date() }).where(eq(scanJobs.id, jobId)).returning())[0];
@@ -108,7 +119,6 @@ export async function POST(request: NextRequest) {
 
       for (const idChunk of metadataChunks) {
         if (job.emailsProcessedCount + processedInThisChunk >= job.totalEmailsToScan) {
-          console.log(`Job ${jobId}: Reached scan limit (${job.totalEmailsToScan}), stopping metadata fetch.`);
           break;
         }
 
@@ -135,8 +145,6 @@ export async function POST(request: NextRequest) {
                 faviconUrl,
               });
             }
-          } else if (result.status === 'rejected') {
-            console.warn(`Job ${jobId}: Failed to fetch metadata for an email:`, result.reason);
           }
         }
         if (job.emailsProcessedCount + processedInThisChunk >= job.totalEmailsToScan) break;
@@ -156,11 +164,7 @@ export async function POST(request: NextRequest) {
 
     if (isComplete) {
       updateData.status = 'COMPLETED';
-      // updateData.discoveredNewsletters = [];
       updateData.completedAt = new Date();
-      console.log(
-        `Job ${jobId}: Scan completed. Processed ${emailsProcessedCount} emails. Found ${discoveredNewsletters.length} newsletters.`
-      );
 
       if (!job.userId) {
         return NextResponse.json(
@@ -197,10 +201,6 @@ export async function POST(request: NextRequest) {
             .insert(userSubscriptions)
             .values({ userId: job.userId, newsletterId: newCatalogEntry.id, unsubscribeUrl: newsletter.unsubscribeUrl })
             .onConflictDoNothing();
-
-          console.log(
-            `Job ${jobId}: Added newsletter ${newsletter.name} to user ${job.userId}'s subscriptions and to the catalog.`
-          );
         }
       }
 
@@ -208,9 +208,6 @@ export async function POST(request: NextRequest) {
       await db.update(users).set({ hasOnboarded: true }).where(eq(users.id, job.userId));
     } else {
       updateData.status = 'PENDING';
-      console.log(
-        `Job ${jobId}: Chunk processed. Processed ${emailsProcessedCount}/${job.totalEmailsToScan}. Found ${discoveredNewsletters.length}. Next page: ${!!nextPageToken}`
-      );
     }
 
     await db.update(scanJobs).set(updateData).where(eq(scanJobs.id, jobId));
@@ -221,35 +218,35 @@ export async function POST(request: NextRequest) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jobId }),
-      }).catch((error) => {
-        console.error(`Error triggering next chunk for job ${jobId}:`, error);
+      }).catch(() => {
         db.update(scanJobs)
           .set({
             error: 'We had trouble processing all your emails. The scan results may be incomplete.',
             status: 'FAILED',
           })
           .where(eq(scanJobs.id, jobId))
-          .catch((e) => console.error('Failed to update job after continuation error:', e));
+          .catch(() => {});
       });
     }
 
-    return NextResponse.json({
-      success: true,
-      data: { jobId, status: isComplete ? 'COMPLETED' : 'PROCESSING' },
-      status: isComplete ? 200 : 202,
-    });
-  } catch (error: any) {
-    console.error(`Error processing job ${jobId}:`, error);
-
+    return NextResponse.json(
+      {
+        success: true,
+        data: { jobId, status: isComplete ? 'COMPLETED' : 'PROCESSING' },
+      },
+      { status: isComplete ? 200 : 202 }
+    );
+  } catch (error: unknown) {
     let userFriendlyMessage = "We're having trouble scanning your inbox. Please try again later.";
 
     // Provide more specific messages for common errors
-    if (error.message?.includes('Gmail')) {
+    const errorMessage = error instanceof Error ? error.message : '';
+    if (errorMessage.includes('Gmail')) {
       userFriendlyMessage =
         "We couldn't access your Gmail account. Please check your Google permissions and try again.";
-    } else if (error.message?.includes('rate limit') || error.message?.includes('quota')) {
+    } else if (errorMessage.includes('rate limit') || errorMessage.includes('quota')) {
       userFriendlyMessage = "We've reached the limit for Gmail requests. Please wait a few minutes and try again.";
-    } else if (error.message?.includes('token') || error.message?.includes('auth')) {
+    } else if (errorMessage.includes('token') || errorMessage.includes('auth')) {
       userFriendlyMessage = 'Your Google login has expired. Please sign in again to continue scanning.';
     }
 

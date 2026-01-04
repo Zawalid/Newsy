@@ -19,8 +19,7 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       );
     }
-  } catch (error) {
-    console.log(error);
+  } catch {
     return NextResponse.json(
       { success: false, error: { message: 'Malformed request body', code: 400 } },
       { status: 400 }
@@ -68,8 +67,7 @@ export async function POST(request: NextRequest) {
     }
 
     return NextResponse.json({ success: true, data: { jobId: updatedJob.id, status: 'CANCELLED' } }, { status: 200 });
-  } catch (error: any) {
-    console.error(`Error cancelling scan job ${jobId} for user ${userId}:`, error);
+  } catch {
     return NextResponse.json(
       { success: false, error: { message: 'Failed to cancel scan job due to an internal error.', code: 500 } },
       { status: 500 }

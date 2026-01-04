@@ -87,8 +87,7 @@ export async function GET(request: NextRequest) {
             controller.enqueue(encoder.encode(getChunk('job-status', job)));
             return false;
           }
-        } catch (error: any) {
-          console.error(`SSE Error (Job ${jobIdNum}): Failed to fetch scan status - ${error.message}`); // Necessary log
+        } catch {
           controller.enqueue(
             encoder.encode(
               getChunk('job-error', {

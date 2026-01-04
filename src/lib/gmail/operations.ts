@@ -17,8 +17,7 @@ const performGmailOperation = async <T>(
 
     if (result !== undefined) return { success: true, data: result };
     else return { success: true, data: undefined };
-  } catch (error: any) {
-    console.error('Gmail Operation Error:', error);
+  } catch (error: unknown) {
     return { success: false, error: handleGmailError(error) };
   }
 };
@@ -41,9 +40,9 @@ export const fetchEmail = async (emailId: string): Promise<APIResult<Email>> => 
 
     try {
       return await parseEmail(decoded, emailId, res.data.labelIds || []);
-    } catch (parseError: any) {
-      console.error(`Failed to parse email ID ${emailId}:`, parseError);
-      throw new Error(`Failed to parse email content for ID ${emailId}: ${parseError.message}`);
+    } catch (parseError: unknown) {
+      const message = parseError instanceof Error ? parseError.message : 'Unknown parse error';
+      throw new Error(`Failed to parse email content for ID ${emailId}: ${message}`);
     }
   });
 };
@@ -104,14 +103,9 @@ export const fetchEmails = async (
     const results = await Promise.allSettled(messages.map((msg) => fetchEmailMetadataOnly(msg.id!)));
 
     const successfulEmails: EmailMetadata[] = [];
-    results.forEach((result, index) => {
-      if (result.status === 'fulfilled' && result.value.success && result.value.data)
+    results.forEach((result) => {
+      if (result.status === 'fulfilled' && result.value.success && result.value.data) {
         successfulEmails.push(result.value.data);
-      else {
-        console.warn(
-          `Failed to fetch metadata for email ID ${messages[index].id}:`,
-          result.status === 'rejected' ? result.reason : 'No data returned'
-        );
       }
     });
 

@@ -10,19 +10,24 @@ export async function GET() {
     return NextResponse.json({ success: false, error: { message: 'Unauthorized', code: 401 } }, { status: 401 });
   }
 
-  const subscriptions = await db.query.userSubscriptions.findMany({
-    where: eq(userSubscriptions.userId, userId),
-    with: { newsletter: true },
-  });
+  try {
+    const subscriptions = await db.query.userSubscriptions.findMany({
+      where: eq(userSubscriptions.userId, userId),
+      with: { newsletter: true },
+    });
 
-  console.log(subscriptions.length);
+    if (subscriptions.length === 0) {
+      return NextResponse.json(
+        { success: false, error: { message: 'No subscriptions found', code: 404 } },
+        { status: 404 }
+      );
+    }
 
-  if (!subscriptions) {
+    return NextResponse.json({ success: true, data: subscriptions }, { status: 200 });
+  } catch {
     return NextResponse.json(
-      { success: false, error: { message: 'No subscriptions found', code: 404 } },
-      { status: 404 }
+      { success: false, error: { message: 'Failed to fetch subscriptions', code: 500 } },
+      { status: 500 }
     );
   }
-
-  return NextResponse.json({ success: true, data: subscriptions }, { status: 200 });
 }

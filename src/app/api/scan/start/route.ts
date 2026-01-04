@@ -33,7 +33,6 @@ export async function POST(request: NextRequest) {
   try {
     const profile = await getGmailProfile();
     if (!profile.success) {
-      console.error('Failed to get Gmail profile:', profile.error);
       return NextResponse.json(
         {
           success: false,
@@ -69,18 +68,16 @@ export async function POST(request: NextRequest) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ jobId }),
-    }).catch((error) => {
-      console.error(`Error triggering process for job ${jobId}:`, error);
+    }).catch(() => {
       db.update(scanJobs)
         .set({ status: 'FAILED', error: "We couldn't start processing your emails. Please try again later." })
         .where(eq(scanJobs.id, jobId))
-        .catch((e) => console.error('Failed to mark job as failed after trigger error:', e));
+        .catch(() => {});
     });
 
     return NextResponse.json({ success: true, data: { jobId, status: 'PENDING' } }, { status: 200 });
-  } catch (error: any) {
-    console.error('Error initiating scan:', error);
-    const errorMessage = error.message || "We couldn't start your scan right now. Please try again later.";
+  } catch (error: unknown) {
+    const errorMessage = error instanceof Error ? error.message : "We couldn't start your scan right now. Please try again later.";
     return NextResponse.json({ success: false, error: { message: errorMessage, code: 500 } }, { status: 500 });
   }
 }
