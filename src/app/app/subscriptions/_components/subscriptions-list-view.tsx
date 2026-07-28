@@ -10,6 +10,8 @@ interface SubscriptionsListViewProps {
   toggleFavorite: (id: string) => void;
   handleUnsubscribe: (subscription: UserSubscriptionWithNewsletter) => void;
   handleOpenTagDialog: (subscription: UserSubscriptionWithNewsletter) => void;
+  handleRename: (subscription: UserSubscriptionWithNewsletter) => void;
+  handleRemove: (subscription: UserSubscriptionWithNewsletter) => void;
 }
 
 export function SubscriptionsListView({
@@ -20,6 +22,8 @@ export function SubscriptionsListView({
   toggleFavorite,
   handleUnsubscribe,
   handleOpenTagDialog,
+  handleRename,
+  handleRemove,
 }: SubscriptionsListViewProps) {
   return (
     <motion.div
@@ -55,6 +59,8 @@ export function SubscriptionsListView({
                 onToggleFavorite={toggleFavorite}
                 onUnsubscribe={handleUnsubscribe}
                 onOpenTagDialog={handleOpenTagDialog}
+                onRename={handleRename}
+                onRemove={handleRemove}
               />
             ))}
           </AnimatePresence>

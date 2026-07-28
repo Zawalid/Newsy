@@ -23,6 +23,8 @@ interface SubscriptionListItemProps {
   onToggleFavorite: (id: string) => void;
   onUnsubscribe: (subscription: UserSubscriptionWithNewsletter) => void;
   onOpenTagDialog: (subscription: UserSubscriptionWithNewsletter) => void;
+  onRename: (subscription: UserSubscriptionWithNewsletter) => void;
+  onRemove: (subscription: UserSubscriptionWithNewsletter) => void;
 }
 
 export function SubscriptionListItem({
@@ -32,6 +34,8 @@ export function SubscriptionListItem({
   onToggleFavorite,
   onUnsubscribe,
   onOpenTagDialog,
+  onRename,
+  onRemove,
 }: SubscriptionListItemProps) {
   return (
     <motion.tr
@@ -125,9 +129,9 @@ export function SubscriptionListItem({
               </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align='end'>
-              <DropdownMenuItem>
+              <DropdownMenuItem onClick={() => onRename(subscription)}>
                 <Edit className='mr-2 h-4 w-4' />
-                Edit
+                Rename
               </DropdownMenuItem>
               <DropdownMenuItem onClick={() => onOpenTagDialog(subscription)}>
                 <Tag className='mr-2 h-4 w-4' />
@@ -142,7 +146,7 @@ export function SubscriptionListItem({
                 </DropdownMenuItem>
               )}
               <DropdownMenuSeparator />
-              <DropdownMenuItem className='text-destructive'>
+              <DropdownMenuItem className='text-destructive' onClick={() => onRemove(subscription)}>
                 <Trash2 className='mr-2 h-4 w-4' />
                 Remove
               </DropdownMenuItem>

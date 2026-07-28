@@ -36,10 +36,7 @@ declare global {
 
   // User Subscription type
   type UserSubscription = UserSubscriptionType;
-  type UserSubscriptionWithNewsletter = UserSubscription & { newsletter: Newsletter } & {
-    isRead: boolean;
-    isFavorite: boolean;
-  };
+  type UserSubscriptionWithNewsletter = UserSubscription & { newsletter: Newsletter };
   type NewUserSubscription = NewUserSubscriptionType;
 }
 

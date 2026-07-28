@@ -179,11 +179,12 @@ export const userSubscriptions = pgTable(
       .notNull()
       .$defaultFn(() => crypto.randomUUID()),
     userId: text().notNull(),
-    newsletterId: text().notNull().unique(),
+    newsletterId: text().notNull(),
     status: userSubscriptionStatus().default('ACTIVE').notNull(),
     unsubscribeUrl: text(),
     customNameForUser: text(),
     userTags: jsonb().$type<string[]>(),
+    isFavorite: boolean().default(false).notNull(),
 
     //?  Can be used incase i implement re-scanning to check if the newsletter is still active amd the user is still subscribed
     // firstDiscoveredInScanJobId: text(),
@@ -195,7 +196,9 @@ export const userSubscriptions = pgTable(
       .$onUpdate(() => new Date())
       .notNull(),
   },
-  (table) => [index('user_subscription_idx').on(table.userId, table.newsletterId)]
+  // Composite unique so multiple users can each subscribe to the same newsletter,
+  // while a single user can't have duplicate subscriptions to one newsletter.
+  (table) => [uniqueIndex('user_subscription_user_newsletter_unique').on(table.userId, table.newsletterId)]
 );
 
 // === TYPE EXPORTS ===

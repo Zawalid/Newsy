@@ -8,6 +8,8 @@ interface SubscriptionsGridViewProps {
   toggleFavorite: (id: string) => void;
   handleUnsubscribe: (subscription: UserSubscriptionWithNewsletter) => void;
   handleOpenTagDialog: (subscription: UserSubscriptionWithNewsletter) => void;
+  handleRename: (subscription: UserSubscriptionWithNewsletter) => void;
+  handleRemove: (subscription: UserSubscriptionWithNewsletter) => void;
 }
 
 export function SubscriptionsGridView({
@@ -17,6 +19,8 @@ export function SubscriptionsGridView({
   toggleFavorite,
   handleUnsubscribe,
   handleOpenTagDialog,
+  handleRename,
+  handleRemove,
 }: SubscriptionsGridViewProps) {
   return (
     <motion.div 
@@ -43,6 +47,8 @@ export function SubscriptionsGridView({
               onToggleFavorite={toggleFavorite}
               onUnsubscribe={handleUnsubscribe}
               onOpenTagDialog={handleOpenTagDialog}
+              onRename={handleRename}
+              onRemove={handleRemove}
             />
           </motion.div>
         ))}

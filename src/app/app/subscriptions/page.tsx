@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useMemo } from 'react';
 import { toast } from 'sonner';
 import { AnimatePresence } from 'framer-motion';
 
@@ -15,12 +15,13 @@ import { UnsubscribeDialog } from './_components/unsubscribe-dialog';
 import { PageHeader } from './_components/page-header';
 import { FilteredEmptyState } from './_components/filtered-empty-state';
 import { TagManagementDialog } from './_components/tag-management-dialog';
+import { RenameDialog } from './_components/rename-dialog';
 
 import { useSubscriptions } from './_hooks/use-subscriptions';
+import { useSubscriptionActions } from './_hooks/use-subscription-actions';
 
 export default function SubscriptionsPage() {
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [filteredSubscriptions, setFilteredSubscriptions] = useState<UserSubscriptionWithNewsletter[]>([]);
   const [selectedSubscriptions, setSelectedSubscriptions] = useState<string[]>([]);
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<string>('all');
@@ -29,12 +30,12 @@ export default function SubscriptionsPage() {
   const [currentSubscription, setCurrentSubscription] = useState<UserSubscriptionWithNewsletter | null>(null);
   const [tagDialogOpen, setTagDialogOpen] = useState(false);
   const [editingTags, setEditingTags] = useState<string[]>([]);
+  const [renameDialogOpen, setRenameDialogOpen] = useState(false);
 
   const { subscriptions, isLoading, error } = useSubscriptions();
+  const actions = useSubscriptionActions();
 
-  useEffect(() => {
-    if (!subscriptions.length) return;
-
+  const filteredSubscriptions = useMemo(() => {
     let result = [...subscriptions];
 
     const statusMap = {
@@ -63,7 +64,7 @@ export default function SubscriptionsPage() {
 
     const getSortValue = (sub: UserSubscriptionWithNewsletter) => sub.customNameForUser || sub.newsletter.name;
 
-    result = result.sort((a, b) => {
+    return result.sort((a, b) => {
       switch (sortBy) {
         case 'name-asc':
           return getSortValue(a).localeCompare(getSortValue(b));
@@ -75,44 +76,48 @@ export default function SubscriptionsPage() {
           return a.createdAt.getTime() - b.createdAt.getTime();
         default:
           return 0;
-        // case 'last-email-newest':
-        // case 'last-email-oldest':
-        //   if (!a.lastEmailReceivedAt) return 1;
-        //   if (!b.lastEmailReceivedAt) return -1;
-        //   const comparison = a.lastEmailReceivedAt.getTime() - b.lastEmailReceivedAt.getTime();
-        //   return sortBy === 'last-email-newest' ? -comparison : comparison;
       }
     });
-
-    // TODO (Phase 1): derive this via useMemo when wiring the real subscriptions API.
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setFilteredSubscriptions(result);
   }, [subscriptions, statusFilter, searchQuery, sortBy]);
+
+  // Open the provider's unsubscribe link synchronously within the click to avoid popup blocking.
+  const openUnsubscribeUrl = (url?: string | null) => {
+    if (!url) return;
+    try {
+      const { protocol } = new URL(url);
+      if (protocol === 'https:' || protocol === 'http:' || protocol === 'mailto:') {
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+    } catch {
+      // Ignore malformed unsubscribe URLs.
+    }
+  };
 
   const handleConfirmUnsubscribe = (bulk: boolean) => {
     setUnsubscribeDialogOpen(false);
     if (bulk) {
-      toast.success('Bulk Unsubscribe', {
-        description: `Unsubscribed from ${selectedSubscriptions.length} newsletters`,
-      });
+      const ids = [...selectedSubscriptions];
       setSelectedSubscriptions([]);
+      ids.forEach((id) => actions.unsubscribe(id).catch(() => null));
+      toast.success('Unsubscribed', { description: `Unsubscribed from ${ids.length} newsletters` });
     } else {
       if (!currentSubscription) return;
-      toast.success('Unsubscribed', {
-        description: `You've been unsubscribed from ${currentSubscription.newsletter.name}`,
-      });
+      const { id, newsletter, unsubscribeUrl } = currentSubscription;
+      openUnsubscribeUrl(unsubscribeUrl);
+      actions.unsubscribe(id).catch(() => null);
+      toast.success('Unsubscribed', { description: `You've been unsubscribed from ${newsletter.name}` });
       setCurrentSubscription(null);
     }
   };
 
   const toggleFavorite = (id: string) => {
     const sub = subscriptions.find((s) => s.id === id);
-    if (sub) {
-      const actionText = sub.isFavorite ? 'removed from' : 'added to';
-      toast.success(`${sub.isFavorite ? 'Removed from' : 'Added to'} favorites`, {
-        description: `${sub.newsletter.name} ${actionText} favorites`,
-      });
-    }
+    if (!sub) return;
+    const next = !sub.isFavorite;
+    actions.toggleFavorite(id, next);
+    toast.success(next ? 'Added to favorites' : 'Removed from favorites', {
+      description: `${sub.newsletter.name} ${next ? 'added to' : 'removed from'} favorites`,
+    });
   };
 
   const toggleSelection = (id: string) => {
@@ -137,13 +142,26 @@ export default function SubscriptionsPage() {
     setTagDialogOpen(true);
   };
 
-  const handleUpdateTags = (
-    subscriptionId: string
-    //  newTags: string[]
-  ) => {
+  const handleUpdateTags = (subscriptionId: string, newTags: string[]) => {
+    actions.updateTags(subscriptionId, newTags);
     toast.success('Tags updated', {
       description: `Tags have been updated for ${subscriptions.find((s) => s.id === subscriptionId)?.newsletter.name}`,
     });
+  };
+
+  const handleOpenRenameDialog = (subscription: UserSubscriptionWithNewsletter) => {
+    setCurrentSubscription(subscription);
+    setRenameDialogOpen(true);
+  };
+
+  const handleRename = (id: string, name: string | null) => {
+    actions.rename(id, name);
+    toast.success('Renamed', { description: 'Your custom name has been saved.' });
+  };
+
+  const handleRemove = (subscription: UserSubscriptionWithNewsletter) => {
+    actions.setStatus(subscription.id, 'IGNORED_BY_USER');
+    toast.success('Removed', { description: `${subscription.newsletter.name} moved to Ignored.` });
   };
 
   const toolbarProps = {
@@ -173,6 +191,8 @@ export default function SubscriptionsPage() {
       setUnsubscribeDialogOpen(true);
     },
     handleOpenTagDialog,
+    handleRename: handleOpenRenameDialog,
+    handleRemove,
   };
 
   if (filteredSubscriptions.length === 0) {
@@ -222,6 +242,13 @@ export default function SubscriptionsPage() {
         onUpdateTags={handleUpdateTags}
         userTags={editingTags}
         setUserTags={setEditingTags}
+      />
+
+      <RenameDialog
+        open={renameDialogOpen}
+        onOpenChange={setRenameDialogOpen}
+        subscription={currentSubscription}
+        onRename={handleRename}
       />
     </div>
   );

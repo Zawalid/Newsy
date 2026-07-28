@@ -1,16 +1,26 @@
-// import { fetchAPI } from '@/utils/fetchAPI';
-// import { useQuery } from '@tanstack/react-query';
-import { SAMPLE_SUBSCRIPTIONS } from '@/data-access/sample.data';
+import { useQuery } from '@tanstack/react-query';
+import { fetchAPI } from '@/utils/fetchAPI';
+
+// Timestamps arrive as JSON strings; revive them so date sorting/formatting works.
+const normalizeSubscription = (sub: UserSubscriptionWithNewsletter): UserSubscriptionWithNewsletter => ({
+  ...sub,
+  createdAt: new Date(sub.createdAt),
+  updatedAt: new Date(sub.updatedAt),
+});
 
 export const useSubscriptions = () => {
-  // const { data, isPending: isLoading } = useQuery({
-  //   queryKey: ['subscriptions'],
-  //   queryFn: () => fetchAPI<UserSubscriptionWithNewsletter[]>('/api/subscriptions'),
-  // });
+  const { data, isPending, error } = useQuery({
+    queryKey: ['subscriptions'],
+    queryFn: async () => {
+      const res = await fetchAPI<UserSubscriptionWithNewsletter[]>('/api/subscriptions');
+      if (!res.success) throw new Error(res.error.message);
+      return (res.data ?? []).map(normalizeSubscription);
+    },
+  });
 
-  // if (!data || !data.success) return { subscriptions: [], isLoading, error: data?.error ?? null };
-
-  // return { subscriptions: data?.data ?? [], isLoading, error: null };
-
-  return { subscriptions: SAMPLE_SUBSCRIPTIONS, isLoading: false, error: null };
+  return {
+    subscriptions: data ?? [],
+    isLoading: isPending,
+    error: error ? { message: error.message, code: 500 } : null,
+  };
 };

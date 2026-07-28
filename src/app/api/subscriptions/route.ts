@@ -16,13 +16,7 @@ export async function GET() {
       with: { newsletter: true },
     });
 
-    if (subscriptions.length === 0) {
-      return NextResponse.json(
-        { success: false, error: { message: 'No subscriptions found', code: 404 } },
-        { status: 404 }
-      );
-    }
-
+    // An empty list is a valid state, not an error.
     return NextResponse.json({ success: true, data: subscriptions }, { status: 200 });
   } catch {
     return NextResponse.json(
