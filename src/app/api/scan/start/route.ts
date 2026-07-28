@@ -3,6 +3,7 @@ import { and, eq, notInArray } from 'drizzle-orm';
 import { db } from '@/db';
 import { scanJobs } from '@/db/schema';
 import { getUserIdFromSession } from '@/lib/auth';
+import { internalRequestHeaders } from '@/lib/auth/internal';
 import { getGmailProfile } from '@/lib/gmail/operations';
 import { DEFAULT_DEPTH_SIZES, DEFAULT_SCAN_SETTINGS } from '@/utils/constants';
 
@@ -66,7 +67,7 @@ export async function POST(request: NextRequest) {
     const processUrl = `${process.env.NEXT_PUBLIC_APP_URL || new URL(request.url).origin}/api/scan/process`;
     fetch(processUrl, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: internalRequestHeaders(),
       body: JSON.stringify({ jobId }),
     }).catch(() => {
       db.update(scanJobs)

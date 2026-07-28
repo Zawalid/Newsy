@@ -34,6 +34,8 @@ export function Scanning({ scanResponse, onCancel }: { scanResponse: ScanRespons
     const { emailsProcessedCount, totalEmailsToScan, newslettersFoundCount, startedAt, status } = scanResponse;
 
     const startTime = new Date(startedAt).getTime();
+    // Wall-clock elapsed time for live ETA; this memo recomputes on each polled SSE update.
+    // eslint-disable-next-line react-hooks/purity
     const elapsedTime = Math.max(0.001, (Date.now() - startTime) / 1000); // in seconds
 
     // Improved percent calculation with proper bounds checking

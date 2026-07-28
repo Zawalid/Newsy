@@ -17,23 +17,24 @@ export default function PaginationControls({
   const [pageToken, setPageToken] = useQueryState("pageToken", { defaultValue: "" });
   const [pageHistory, setPageHistory] = useState<string[]>([]);
 
-  // Load history from sessionStorage on mount
+  // Load persisted page history from sessionStorage once on mount.
   useEffect(() => {
-    const storedHistory = sessionStorage.getItem(STORAGE_KEY);
-    if (storedHistory) {
+    const stored = sessionStorage.getItem(STORAGE_KEY);
+    let parsed: string[] = [];
+    if (stored) {
       try {
-        const parsedHistory = JSON.parse(storedHistory) as string[];
-        setPageHistory(parsedHistory);
+        parsed = JSON.parse(stored) as string[];
       } catch {
-        setPageHistory([]);
+        parsed = [];
       }
-    } else {
-      setPageHistory([]);
     }
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setPageHistory(parsed);
   }, []);
 
   // Update history when pageToken changes
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setPageHistory((prevHistory) => {
       if (prevHistory.length === 0 || prevHistory[prevHistory.length - 1] !== pageToken) {
         const newHistory = [...prevHistory, pageToken];

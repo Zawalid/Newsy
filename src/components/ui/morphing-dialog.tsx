@@ -155,6 +155,8 @@ function MorphingDialogContent({ children, className, style }: MorphingDialogCon
         'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
       );
       if (focusableElements && focusableElements.length > 0) {
+        // Sync focus-trap boundaries with the mounted dialog's DOM.
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         setFirstFocusableElement(focusableElements[0] as HTMLElement);
         setLastFocusableElement(focusableElements[focusableElements.length - 1] as HTMLElement);
         (focusableElements[0] as HTMLElement).focus();
@@ -197,7 +199,9 @@ function MorphingDialogContainer({ children }: MorphingDialogContainerProps) {
   const { isOpen, uniqueId } = useMorphingDialog();
   const [mounted, setMounted] = useState(false);
 
+  // Portal mount gate for SSR safety.
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
     return () => setMounted(false);
   }, []);

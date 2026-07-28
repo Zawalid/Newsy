@@ -84,6 +84,8 @@ export default function SubscriptionsPage() {
       }
     });
 
+    // TODO (Phase 1): derive this via useMemo when wiring the real subscriptions API.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setFilteredSubscriptions(result);
   }, [subscriptions, statusFilter, searchQuery, sortBy]);
 

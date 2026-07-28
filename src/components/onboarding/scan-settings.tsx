@@ -41,8 +41,10 @@ export function ScanSettings({
 }: ScanSettingsProps) {
   const [localSettings, setLocalSettings] = useState<ScanSettings>(currentSettings);
 
+  // Reset the local form to the latest settings whenever the dialog is (re)opened.
   useEffect(() => {
     if (open) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setLocalSettings(currentSettings);
     }
   }, [currentSettings, open]);

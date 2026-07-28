@@ -29,9 +29,10 @@ export default function Inbox({ children, defaultLayout = [25, 75], placeholderD
   const isMobile = useMediaQuery('(max-width: 768px)');
   const { emails, nextPageToken, isLoading, isFetching, invalidate } = useEmails(query, pageToken, placeholderData);
 
+  // Sync collapse state with route/viewport changes (isCollapsed is also user-controlled via panel props).
   useEffect(() => {
-    if (isMobile) setIsCollapsed(id !== null);
-    else setIsCollapsed(false);
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setIsCollapsed(isMobile ? id !== null : false);
   }, [id, isMobile]);
 
   return (

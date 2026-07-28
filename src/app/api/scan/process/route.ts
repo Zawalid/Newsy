@@ -6,7 +6,7 @@ import { getGmailClient } from '@/lib/gmail/client';
 import { fetchEmailMetadataOnly } from '@/lib/gmail/operations';
 import { getFaviconFromAddress, getWebsiteUrlFromAddress, isNewsletter } from '@/lib/gmail/utils';
 import { DEFAULT_GMAIL_LIST_PAGE_SIZE, DEFAULT_CHUNK_SIZE } from '@/utils/constants';
-import { getUserIdFromSession } from '@/lib/auth';
+import { isInternalRequest, internalRequestHeaders } from '@/lib/auth/internal';
 
 const chunkArray = <T>(arr: T[], size: number): T[][] =>
   Array.from({ length: Math.ceil(arr.length / size) }, (_, i) => arr.slice(i * size, i * size + size));
@@ -46,9 +46,11 @@ const buildGmailQueryString = (categories?: ScanSettings['categories'] | null): 
 };
 
 export async function POST(request: NextRequest) {
-  const userId = await getUserIdFromSession();
-
-  if (!userId) {
+  // Internal-only endpoint: invoked server-to-server by /api/scan/start and by itself
+  // to continue paging. It authenticates via a shared internal secret rather than a user
+  // session, since a server-to-server fetch carries no session cookie. The job row's
+  // userId is the authoritative owner for all subsequent work.
+  if (!isInternalRequest(request)) {
     return NextResponse.json(
       { success: false, error: { message: 'Unauthorized', code: 401 } },
       { status: 401 }
@@ -82,14 +84,6 @@ export async function POST(request: NextRequest) {
       );
     }
     job = updatedJobs[0];
-
-    // Verify job belongs to the authenticated user
-    if (job.userId !== userId) {
-      return NextResponse.json(
-        { success: false, error: { message: 'Unauthorized', code: 403 } },
-        { status: 403 }
-      );
-    }
 
     if (!job.startedAt) {
       job = (await db.update(scanJobs).set({ startedAt: new Date() }).where(eq(scanJobs.id, jobId)).returning())[0];
@@ -216,7 +210,7 @@ export async function POST(request: NextRequest) {
       const processUrl = `${process.env.NEXT_PUBLIC_APP_URL || new URL(request.url).origin}/api/scan/process`;
       fetch(processUrl, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: internalRequestHeaders(),
         body: JSON.stringify({ jobId }),
       }).catch(() => {
         db.update(scanJobs)

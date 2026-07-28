@@ -1,7 +1,6 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Image from 'next/image';
 
 const integrations = [
     { name: 'Gmail', logo: '/icons/gmail.svg', status: 'Active' }, // Assuming we might have these or need placeholders
