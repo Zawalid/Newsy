@@ -18,7 +18,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   const pageTitle = useMemo(() => {
     const path = pathname.split('/').filter(Boolean);
     const currentSection = path[1] || 'inbox';
-    const sectionTitles: Record<string, string> = { inbox: 'Inbox', subscriptions: 'Subscriptions' };
+    const sectionTitles: Record<string, string> = {
+      inbox: 'Inbox',
+      subscriptions: 'Subscriptions',
+      settings: 'Settings',
+    };
 
     return sectionTitles[currentSection] || 'Inbox';
   }, [pathname]);

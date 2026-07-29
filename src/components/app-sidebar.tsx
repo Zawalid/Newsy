@@ -3,7 +3,7 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Inbox, Newspaper, Rss } from 'lucide-react';
+import { Inbox, Newspaper, Rss, Settings2 } from 'lucide-react';
 
 import { NavMain } from '@/components/nav-main';
 import { NavFavorites } from '@/components/nav-favorites';
@@ -23,6 +23,7 @@ import { useSubscriptions } from '@/app/app/subscriptions/_hooks/use-subscriptio
 const NAV_ITEMS = [
   { title: 'Inbox', url: '/app/inbox', icon: Inbox },
   { title: 'Subscriptions', url: '/app/subscriptions', icon: Rss },
+  { title: 'Settings', url: '/app/settings', icon: Settings2 },
 ];
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
