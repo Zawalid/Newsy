@@ -6,7 +6,7 @@ declare global {
 
   type EmailPriority = 'normal' | 'low' | 'high';
 
-  type EmailAction = 'markAsRead' | 'markAsUnread' | 'star' | 'unstar' | 'moveToTrash' | 'removeFromTrash';
+  type EmailAction = 'markAsRead' | 'markAsUnread' | 'star' | 'unstar' | 'moveToTrash' | 'removeFromTrash' | 'archive';
 
   // Email-related interfaces
   interface AddressBody {

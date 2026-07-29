@@ -138,7 +138,7 @@ export function useEmailActions() {
     if (update) updateEmailsCache('update', emailId, update);
 
     // Check if email should be added or removed from current view
-    if (shouldRemoveFromView(action, emailId, update) || action === 'moveToTrash') {
+    if (shouldRemoveFromView(action, emailId, update) || action === 'moveToTrash' || action === 'archive') {
       updateEmailsCache('remove', emailId);
     } else if (update && shouldAddToView(action)) {
       updateEmailsCache('add', emailId, update);
@@ -180,6 +180,14 @@ export function useEmailActions() {
         router.replace('/app/inbox?' + searchParams.toString());
       }
       return executeEmailAction('moveToTrash', emailId, undefined, 'Error deleting email');
+    },
+
+    archive: async (emailId: string, redirectAfterArchive = false) => {
+      if (redirectAfterArchive) {
+        const searchParams = new URLSearchParams(window.location.search);
+        router.replace('/app/inbox?' + searchParams.toString());
+      }
+      return executeEmailAction('archive', emailId, undefined, 'Error archiving email');
     },
   };
 }

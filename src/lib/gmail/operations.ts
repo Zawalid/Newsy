@@ -170,6 +170,11 @@ export const untrashEmail = async (id: string): Promise<APIResult<void>> => {
 };
 
 /**
+ * Archives an email by removing it from the inbox (removes the INBOX label).
+ */
+export const archiveEmail = async (id: string): Promise<APIResult<void>> => modifyLabels(id, [], ['INBOX']);
+
+/**
  * Adds the STARRED label to an email.
  */
 export const starEmail = async (id: string): Promise<APIResult<void>> => modifyLabels(id, ['STARRED'], []);

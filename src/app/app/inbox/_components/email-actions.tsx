@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { CornerUpRight, MailOpen, MessageSquareDot, MoreHorizontal, Star, Trash2, UserMinus } from 'lucide-react';
+import { Archive, MailOpen, MessageSquareDot, MoreHorizontal, Star, Trash2, UserMinus } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -17,7 +17,7 @@ import { useAlert } from '@/hooks/use-alert';
 import { useRouter } from 'next/navigation';
 
 export function EmailActions({ email }: { email: Email }) {
-  const { markAsRead, markAsUnread, starEmail, unstarEmail, moveToTrash } = useEmailActions();
+  const { markAsRead, markAsUnread, starEmail, unstarEmail, moveToTrash, archive } = useEmailActions();
   const { showAlert, AlertComponent } = useAlert();
   const router = useRouter();
 
@@ -53,8 +53,8 @@ export function EmailActions({ email }: { email: Email }) {
               {email?.status.isRead ? <MessageSquareDot className='mr-2' /> : <MailOpen className='mr-2' />}
               {email?.status.isRead ? 'Mark as unread' : 'Mark as read'}
             </DropdownMenuItem>
-            <DropdownMenuItem onClick={() => {}}>
-              <CornerUpRight className='mr-2' /> Move to
+            <DropdownMenuItem onClick={() => archive(email.id, true)}>
+              <Archive className='mr-2' /> Archive
             </DropdownMenuItem>
             <DropdownMenuItem
               onClick={() => {

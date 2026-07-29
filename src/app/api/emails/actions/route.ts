@@ -5,6 +5,7 @@ import {
   untrashEmail,
   starEmail,
   unstarEmail,
+  archiveEmail,
 } from '@/lib/gmail/operations';
 import { getUserIdFromSession } from '@/lib/auth';
 
@@ -37,6 +38,9 @@ export async function POST(req: NextRequest) {
         break;
       case 'unstar':
         result = await unstarEmail(emailId);
+        break;
+      case 'archive':
+        result = await archiveEmail(emailId);
         break;
 
       default:
