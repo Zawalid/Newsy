@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Logo } from '@/components/logo';
 
 export function Footer() {
     return (
@@ -6,11 +7,7 @@ export function Footer() {
             <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
                     <div className="col-span-1 md:col-span-2">
-                        <div className="flex items-center gap-2 mb-4">
-                            {/* Logo Placeholder */}
-                            <div className="h-8 w-8 rounded-lg bg-blue-600"></div>
-                            <span className="text-xl font-bold text-gray-900 dark:text-white">Newsy</span>
-                        </div>
+                        <Logo className="mb-4" />
                         <p className="max-w-xs text-gray-600 dark:text-gray-400">
                             Reclaim your inbox and enjoy reading again. The best way to manage
                             your newsletters.

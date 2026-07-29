@@ -1,126 +1,68 @@
 'use client';
 
 import * as React from 'react';
-import { Inbox, MessageSquareDot, Rss, Settings2, Trash2 } from 'lucide-react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { Inbox, Newspaper, Rss } from 'lucide-react';
 
-import { NavFavorites } from '@/components/nav-favorites';
 import { NavMain } from '@/components/nav-main';
-import { NavWorkspaces } from '@/components/nav-workspaces';
-import { Sidebar, SidebarContent, SidebarFooter, SidebarHeader, SidebarRail } from '@/components/ui/sidebar';
+import { NavFavorites } from '@/components/nav-favorites';
+import {
+  Sidebar,
+  SidebarContent,
+  SidebarFooter,
+  SidebarHeader,
+  SidebarMenu,
+  SidebarMenuButton,
+  SidebarMenuItem,
+  SidebarRail,
+} from '@/components/ui/sidebar';
 import { NavUser } from './nav-user';
-import { AccountSwitcher } from './account-switcher';
-import { NavSecondary } from './nav-secondary';
+import { useSubscriptions } from '@/app/app/subscriptions/_hooks/use-subscriptions';
 
-const data = {
-  accounts: [
-    {
-      name: 'Personal',
-      logo: MessageSquareDot,
-      plan: 'Premium',
-    },
-    {
-      name: 'Work',
-      logo: MessageSquareDot,
-      plan: 'Basic',
-    },
-  ],
-  navMain: [
-    {
-      title: 'Inbox',
-      url: '/app/inbox',
-      icon: Inbox,
-      badge: '10',
-    },
-    {
-      title: 'Subscriptions',
-      url: '/app/subscriptions',
-      icon: Rss,
-      badge: '53',
-    },
-  ],
-  navSecondary: [
-    {
-      title: 'Settings',
-      url: '#',
-      icon: Settings2,
-    },
-    {
-      title: 'Trash',
-      url: '#',
-      icon: Trash2,
-    },
-  ],
-  favorites: [
-    {
-      name: 'Project Management & Task Tracking',
-      url: '#',
-      emoji: '📊',
-    },
-    {
-      name: 'Family Recipe Collection & Meal Planning',
-      url: '#',
-      emoji: '🍳',
-    },
-  ],
-  workspaces: [
-    {
-      name: 'Personal Life Management',
-      emoji: '🏠',
-      pages: [
-        {
-          name: 'Daily Journal & Reflection',
-          url: '#',
-          emoji: '📔',
-        },
-        {
-          name: 'Health & Wellness Tracker',
-          url: '#',
-          emoji: '🍏',
-        },
-        {
-          name: 'Personal Growth & Learning Goals',
-          url: '#',
-          emoji: '🌟',
-        },
-      ],
-    },
-    {
-      name: 'Travel & Adventure',
-      emoji: '🧳',
-      pages: [
-        {
-          name: 'Trip Planning & Itineraries',
-          url: '#',
-          emoji: '🗺️',
-        },
-        {
-          name: 'Travel Bucket List & Inspiration',
-          url: '#',
-          emoji: '🌎',
-        },
-        {
-          name: 'Travel Journal & Photo Gallery',
-          url: '#',
-          emoji: '📸',
-        },
-      ],
-    },
-  ],
-};
+const NAV_ITEMS = [
+  { title: 'Inbox', url: '/app/inbox', icon: Inbox },
+  { title: 'Subscriptions', url: '/app/subscriptions', icon: Rss },
+];
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
+  const pathname = usePathname();
+  const { subscriptions } = useSubscriptions();
+
+  const favorites = subscriptions
+    .filter((sub) => sub.isFavorite && sub.status !== 'IGNORED_BY_USER')
+    .map((sub) => ({
+      name: sub.customNameForUser || sub.newsletter.name,
+      address: sub.newsletter.address,
+      faviconUrl: sub.newsletter.faviconUrl,
+    }));
+
+  const navItems = NAV_ITEMS.map((item) => ({ ...item, isActive: pathname.startsWith(item.url) }));
+
   return (
-    <Sidebar collapsible='icon' {...props}>
+    <Sidebar collapsible="icon" {...props}>
       <SidebarHeader>
-        <AccountSwitcher accounts={data.accounts} />
+        <SidebarMenu>
+          <SidebarMenuItem>
+            <SidebarMenuButton asChild size="lg">
+              <Link href="/app/inbox">
+                <span className="bg-primary text-primary-foreground flex aspect-square size-8 items-center justify-center rounded-lg">
+                  <Newspaper className="size-5" />
+                </span>
+                <span className="grid flex-1 text-left leading-tight">
+                  <span className="truncate text-base font-semibold">Newsy</span>
+                  <span className="text-muted-foreground truncate text-xs">Newsletter hub</span>
+                </span>
+              </Link>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        </SidebarMenu>
       </SidebarHeader>
       <SidebarContent>
-        <NavMain items={data.navMain} />
-        <NavFavorites favorites={data.favorites} />
-        <NavWorkspaces workspaces={data.workspaces} />
-        <NavSecondary items={data.navSecondary} className='mt-auto opacity-30' />
+        <NavMain items={navItems} />
+        <NavFavorites favorites={favorites} />
       </SidebarContent>
-      <SidebarFooter >
+      <SidebarFooter>
         <NavUser />
       </SidebarFooter>
       <SidebarRail />

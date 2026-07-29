@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { Logo } from '@/components/logo';
 import { useScroll, useMotionValueEvent } from 'framer-motion';
 import { useState } from 'react';
 
@@ -21,11 +22,9 @@ export function Navbar() {
                 }`}
         >
             <div className="container mx-auto flex h-16 items-center justify-between px-4">
-                <div className="flex items-center gap-2">
-                    {/* Logo Placeholder */}
-                    <div className="h-8 w-8 rounded-lg bg-blue-600"></div>
-                    <span className="text-xl font-bold text-gray-900 dark:text-white">Newsy</span>
-                </div>
+                <Link href="/" className="flex items-center">
+                    <Logo />
+                </Link>
 
                 <nav className="hidden md:flex items-center gap-8">
                     <Link href="#features" className="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">

@@ -31,7 +31,7 @@ export function Hero() {
                     className="mx-auto mb-6 max-w-4xl text-5xl font-bold tracking-tight text-gray-900 dark:text-white md:text-7xl"
                 >
                     Your Newsletters, <br />
-                    <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                    <span className="text-blue-600 dark:text-blue-500">
                         Finally Organized.
                     </span>
                 </motion.h1>
@@ -78,11 +78,65 @@ export function Hero() {
                     className="relative mx-auto mt-20 max-w-5xl rounded-xl border border-gray-200 bg-white/50 p-2 shadow-2xl backdrop-blur-sm dark:border-gray-800 dark:bg-gray-900/50"
                 >
                     <div className="aspect-[16/9] overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800">
-                        {/* Placeholder for actual app screenshot or interactive demo */}
-                        <div className="flex h-full w-full items-center justify-center text-gray-400">
-                            <div className="text-center">
-                                <div className="mb-4 text-6xl">📧 ✨</div>
-                                <p>App Interface Preview</p>
+                        {/* Static preview of the Newsy app */}
+                        <div className="flex h-full w-full bg-white text-left dark:bg-gray-900">
+                            {/* Rail */}
+                            <div className="hidden w-16 flex-col items-center gap-4 border-r border-gray-100 py-5 sm:flex dark:border-gray-800">
+                                <div className="flex size-8 items-center justify-center rounded-lg bg-blue-600 text-sm font-bold text-white">N</div>
+                                <div className="size-8 rounded-lg bg-blue-50 dark:bg-blue-950/50" />
+                                <div className="size-8 rounded-lg bg-gray-100 dark:bg-gray-800" />
+                                <div className="size-8 rounded-lg bg-gray-100 dark:bg-gray-800" />
+                            </div>
+                            {/* Newsletter list */}
+                            <div className="w-2/5 border-r border-gray-100 dark:border-gray-800">
+                                <div className="border-b border-gray-100 px-4 py-3 text-xs font-semibold tracking-wide text-gray-400 uppercase dark:border-gray-800">
+                                    Newsletters
+                                </div>
+                                <ul className="divide-y divide-gray-100 dark:divide-gray-800">
+                                    {[
+                                        { n: 'Morning Brew', s: 'Markets rally as...', c: 'bg-amber-500', active: true, unread: true },
+                                        { n: 'Stratechery', s: 'The end of the beginning', c: 'bg-indigo-500', unread: true },
+                                        { n: "Lenny's Newsletter", s: 'How the best PMs...', c: 'bg-rose-500' },
+                                        { n: 'TLDR', s: 'Apple ships new...', c: 'bg-sky-500' },
+                                        { n: 'The Hustle', s: 'The $2B side hustle', c: 'bg-emerald-500' },
+                                    ].map((it) => (
+                                        <li
+                                            key={it.n}
+                                            className={`flex items-center gap-3 px-4 py-3 ${it.active ? 'bg-blue-50/70 dark:bg-blue-950/30' : ''}`}
+                                        >
+                                            <div className={`size-7 shrink-0 rounded-full ${it.c}`} />
+                                            <div className="min-w-0 flex-1">
+                                                <div className="flex items-center gap-2">
+                                                    <span
+                                                        className={`truncate text-sm ${it.unread ? 'font-semibold text-gray-900 dark:text-gray-100' : 'text-gray-600 dark:text-gray-400'}`}
+                                                    >
+                                                        {it.n}
+                                                    </span>
+                                                    {it.unread && <span className="size-1.5 shrink-0 rounded-full bg-blue-600" />}
+                                                </div>
+                                                <p className="truncate text-xs text-gray-400">{it.s}</p>
+                                            </div>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                            {/* Reader */}
+                            <div className="hidden flex-1 flex-col p-6 md:flex">
+                                <div className="h-1 w-24 rounded-full bg-blue-600" />
+                                <h3 className="mt-4 text-lg font-bold text-gray-900 dark:text-white">The end of the beginning</h3>
+                                <div className="mt-3 flex items-center gap-2">
+                                    <div className="size-6 rounded-full bg-indigo-500" />
+                                    <span className="text-xs font-medium text-gray-700 dark:text-gray-300">Stratechery</span>
+                                    <span className="text-xs text-gray-400">· 6 min read</span>
+                                </div>
+                                <div className="mt-5 space-y-2.5">
+                                    <div className="h-2.5 w-full rounded-full bg-gray-100 dark:bg-gray-800" />
+                                    <div className="h-2.5 w-11/12 rounded-full bg-gray-100 dark:bg-gray-800" />
+                                    <div className="h-2.5 w-full rounded-full bg-gray-100 dark:bg-gray-800" />
+                                    <div className="h-2.5 w-4/5 rounded-full bg-gray-100 dark:bg-gray-800" />
+                                    <div className="h-2.5 w-full rounded-full bg-gray-100 dark:bg-gray-800" />
+                                    <div className="h-2.5 w-2/3 rounded-full bg-gray-100 dark:bg-gray-800" />
+                                </div>
                             </div>
                         </div>
                     </div>
